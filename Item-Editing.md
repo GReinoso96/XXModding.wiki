@@ -1,12 +1,17 @@
-Items are defined in:<br/>
-`table/itemData.itm`<br/>
+Items are defined in:
+
+`table/itemData.itm`
 
 # Header
 
-The header is 8 bytes long, the first 4 bytes are always:<br/>
-`66 66 AA 41`<br/>
-The next 4 bytes correspond to the total number of entries, including the first dummy entry:<br/>
-`AF 0B 00 00 = 2.991 Entries`<br/>
+The header is 8 bytes long, the first 4 bytes are always:
+
+`66 66 AA 41`
+
+The next 4 bytes correspond to the total number of entries, including the first dummy entry:
+
+`AF 0B 00 00 = 2.991 Entries`
+
 Increase this value when you add new entries.
 
 # Values
@@ -69,6 +74,7 @@ _*Needs confirmation_
 # Icons
 
 | Hex | Dec | Description |
+| --- | --- | --- |
 | 01 | 01 | Mushroom |
 | 02 | 02 | Fish |
 | 03 | 03 | Herb |
