@@ -64,3 +64,57 @@ _*Needs confirmation_
 | 0E | 14 | Dark Red |
 | 0F | 15 | Dark Blue |
 | 10 | 16 | Dark Purple |
+|...|
+
+# Icons
+
+| Hex | Dec | Description |
+| 01 | 01 | Mushroom |
+| 02 | 02 | Fish |
+| 03 | 03 | Herb |
+| 04 | 04 | Meat |
+| 05 | 05 | Honey |
+| 06 | 06 | Bug |
+| 07 | 07 | Net |
+| 08 | 08 | Berry |
+| 09 | 09 | Ore |
+| 0A | 10 | Claw |
+| 0B | 11 | Hide |
+| 0C | 12 | Scale |
+| 0D | 13 | Monster Part |
+| 0E | 14 | Bone |
+| 0F | 15 | Egg |
+| 10 | 16 | Dung |
+| 11 | 17 | Plate |
+| 12 | 18 | Bait |
+| 13 | 19 | Bugnet |
+| 14 | 20 | BBQ Spit |
+| 15 | 21 | Pickaxe |
+| 16 | 22 | Drink |
+| 17 | 23 | Trap Tool |
+| 18 | 24 | Trap |
+| 19 | 25 | Barrel |
+| 1A | 26 | Bomb |
+| 1B | 27 | Smoke Bomb |
+| 1C | 28 | Ball |
+| 1D | 29 | Pill |
+| 1E | 30 | Ammo |
+| 1F | 31 | Husk |
+| 20 | 32 | Coating |
+| 21 | 33 | Empty Coating |
+| 22 | 34 | Horn |
+| 23 | 35 | Boomerang |
+| 24 | 36 | Ticket |
+| 25 | 37 | Knife |
+| 26 | 38 | Map |
+| 27 | 39 | Binoculars |
+| 28 | 40 | Coin |
+| 29 | 41 | Armor Sphere |
+| 2A | 42 | Whetstone |
+| 2B | 43 | Book |
+| 2C | 44 | Jewel |
+| 2D | 45 | Question Mark |
+| 2E | 46 | White |
+| 2F | 47 | Kinsect (Cut) |
+| 30 | 48 | Kinsect (Impact) |
+| 31 | 49 | Scraps |
