@@ -13,9 +13,10 @@ struct WeaponData {
     byte ailmentType;
     byte ailmentDamage;
     byte slots;
+    byte unk2;
     byte weaponVar;
     byte sortOrder;
-    byte unk2[2];
+    byte unk3[2];
 }
 ```
 
@@ -29,15 +30,43 @@ struct WeaponData {
 * Affinity: The weapon's base affinity.
 * ElementalType: Type of element, check below for a chart.
 * ElementalDamage: Value in-game is this multiplied by 10.
-* AilmentType:Like above, but only appears to accept ailments.
+* AilmentType: Like above, but only appears to accept ailments.
 * AilmentDamage: Ditto.
 * Slots: Up to 3, higher values break the UI and are untested.
+* unk2: Unknown.
 * WeaponVar: Weapon Variable value, controls Gunlance shelling and Hunting Horn notes.
 * SortOrder: Lower numbers come first when sorting, unchecked.
-* unk2: Unknown.
+* unk3: Unknown.
 
-# Notes
+# Information
 * Weapons can use both damage type values at once.
+
+| Value | Gunlance | Hunting Horn |
+| --- | --- | --- |
+| 00 | Normal Lv1 | WBR |
+| 01 | Spread Lv1 | WYR |
+| 02 | Long Lv1 | WGR |
+| 03 | Normal Lv2 | WBY |
+| 04 | Spread Lv2 | WGY |
+| 05 | Long Lv2 | WGB |
+| 06 | Normal Lv3 | PBR |
+| 07 | Spread Lv3 | PYR |
+| 08 | Long Lv3 | PBY |
+| 09 | Normal Lv4 | PGY |
+| 0A | Spread Lv4 | PGB |
+| 0B | Long Lv4 | PGR |
+| 0C | ... | WGC |
+| 0D | | WYC |
+| 0E | | WCB |
+| 0F | | WCR |
+| 10 | | PGC |
+| 11 | | PYC |
+| 12 | | PCB |
+| 13 | | PCR |
+| 14 | | BlBlBl|
+| R: Red | G: Green | B: Blue |
+| Y: Yellow | C: Cyan | P: Pink |
+| W: White | Bl: Black | |
 
 | Weapon Type | In-game damage multiplier |
 | --- | --- |
