@@ -13,15 +13,15 @@ struct WeaponData {
     byte ailmentType;
     byte ailmentDamage;
     byte slots;
+    byte weaponVar;
+    byte sortOrder;
     byte unk2[2];
-    byte sortOrder; //Needs Checking
-    byte unk3[2];
 }
 ```
 
 * Model: Model used by the weapon, it also decides what class a weapon belongs to.
 * Rarity: Rarity level of the weapon, starts at 00 meaning Rare-1.
-* unk1: Unknown.
+* unk1: Unknown, always zero.
 * Price: Zenny price, the value when crafting a weapon is half of this.
 * Sharpness: Sharpness ID, pretty much trial and error.
 * Damage: True raw damage of the weapon, check below for a chart.
@@ -32,9 +32,9 @@ struct WeaponData {
 * AilmentType:Like above, but only appears to accept ailments.
 * AilmentDamage: Ditto.
 * Slots: Up to 3, higher values break the UI and are untested.
-* unk2: Unknown.
+* WeaponVar: Weapon Variable value, controls Gunlance shelling and Hunting Horn notes.
 * SortOrder: Lower numbers come first when sorting, unchecked.
-* unk3: Unknown.
+* unk2: Unknown.
 
 # Notes
 * Weapons can use both damage type values at once.
