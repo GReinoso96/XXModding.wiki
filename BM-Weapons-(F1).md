@@ -37,8 +37,8 @@ struct WeaponData_MHF1
 
 | Weapon Type | In-game damage multiplier |
 | --- | --- |
-| GS & LS | 4.8 |
+| GS | 4.8 |
 | SnS & DB | 1.4 |
-| Hammer & HH | 5.2 |
-| Lance & GL | 2.3 |
+| Hammer | 5.2 |
+| Lance | 2.3 |
 | Gunner | 1.2 |
