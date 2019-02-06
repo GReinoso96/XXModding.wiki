@@ -83,8 +83,8 @@ struct WeaponData {
 | 3 | Thunder | Sleep |
 | 4 | Dragon | |
 | 5 | Ice | |
-| 6 | Poison | |
-| 7 | Paralysis | |
-| 8 | Sleep | |
+| 6 | | |
+| 7 | | |
+| 8 | | |
 
 Credits: YukiHaze, Vuze
