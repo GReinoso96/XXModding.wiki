@@ -2,8 +2,8 @@
 | ----- | ----- |
 | 0017 | Main text strings |
 | ... | ... |
-| 2843 | [[P3 Quest: Harvest Shroom (Village)]] |
-| 2844 | [[P3 Quest: Prescription Pickup (Village)]] |
+| 2843 | [[P3 Quest: Harvest 'Shroom (Village)]] |
+| 2844 | [[P3 Quest: Prescription Pick-Up (Village)]] |
 | 2845 | [[P3 Quest: Jaggi Takedown (Village)]] |
 | 2846 | [[P3 Quest: Bully the Bullfango (Village)]] |
 | 2857 | [[P3 Quest: Harbinger of Terror (Village)]] |
@@ -28,3 +28,39 @@
 | 2924 | [[P3 Quest: Hair of the Dog (Village)]] |
 | ... | ... |
 | 2971 | [[P3 Quest: Harvest Tour: Deserted Island (Village)]] |
+| 2972 | [[P3 Quest: Harvest Tour: Tundra (Village)]] |
+| 2973 | [[P3 Quest: Dancing Qurupeco (Village)]] |
+| 2974 | [[P3 Quest: Violent Carnival! (Village)]] |
+| 2975 | [[P3 Quest: Leading the Charge! (Village)]] |
+| 2976 | [[P3 Quest: Chasing the Trickster!! (Village)]] |
+| 2977 | [[P3 Quest: Rhenoplos Rampage (Village)]] |
+| 2978 | [[P3 Quest: Delicious Swimmers on Desert? (Village)]] |
+| 2979 | [[P3 Quest: Toxic Troublemaker (Village)]] |
+| 2980 | [[P3 Quest: Save our Boat (Village)]] |
+| 2981 | [[P3 Quest: Facing Delicacy? (Village)]] |
+| 2982 | [[P3 Quest: Big Game Hunting (Village)]] |
+| 2983 | [[P3 Quest: Current Events (Village)]] |
+| 2984 | [[P3 Quest: Pirates on a Deserted Island (Village)]] |
+| 2985 | [[P3 Quest: Unique Mushrooms Make Future (Village)]] |
+| 2986 | [[P3 Quest: Bulldrome Onslaught (Village)]] |
+| 2987 | [[P3 Quest: The Snowbound Slider (Village)]] |
+| 2988 | [[P3 Quest: Hypnotic Blue (Village)]] |
+| 2989 | [[P3 Quest: Designer Antlers (Village)]] |
+| ... | ... |
+| 3035 | [[P3 Quest: Harvest Tour: Volcano (Village)]] |
+| 3036 | [[P3 Quest: Dancing at Misty Peaks!?! (Village)]] |
+| 3037 | [[P3 Quest: Rockslide (Village)]] |
+| 3038 | [[P3 Quest: Sand Table Manners (Village)]] |
+| 3039 | [[P3 Quest: Queen's Challenge (Village)]] |
+| 3040 | [[P3 Quest: Qurupeco Bird Hunting! (Village)]] |
+| 3041 | [[P3 Quest: Deserted Island Dustup (Village)]] |
+| 3042 | [[P3 Quest: Sleep Trap (Village)]] |
+| 3043 | [[P3 Quest: The Creeping Venom (Village)]] |
+| 3044 | [[P3 Quest: On Thin Ice (Village)]] |
+| 3045 | [[P3 Quest: Advance! Tundra Expedition (Village)]] |
+| 3046 | [[P3 Quest: Cold Stones (Village)]] |
+| 3047 | [[P3 Quest: Walk N' Roll (Village)]] |
+| 3048 | [[P3 Quest: Field Study (Village)]] |
+| 3049 | [[P3 Quest: Roll the Uroktor (Village)]] |
+| 3050 | [[P3 Quest: Poison Rain (Village)]] |
+| 3052 | [[P3 Quest: Hidden Coal (Village)]] |
