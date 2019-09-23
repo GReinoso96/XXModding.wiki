@@ -25,6 +25,7 @@
 
 ### MHP3rd
 
+[[File List (P3)]]<br/>
 [[EBoot.bin (P3)]]<br/>
 [[Items (P3)]]<br/>
 [[Armors (P3)]]<br/>
