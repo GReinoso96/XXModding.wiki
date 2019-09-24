@@ -120,3 +120,24 @@
 | 3300 | [[P3 Quest: The Creeping Venom (Guild 2★)]] |
 | 3301 | [[P3 Quest: The Snowbound Slider (Guild 2★)]] |
 | 3302 | [[P3 Quest: Cold Stones (Guild 2★)]] |
+| ... | ... |
+| 3355 | [[Harvest Tour: Misty Peaks (Guild 3★)]] |
+| 3356 | [[Harvest Tour: Sandy Plains (Guild 3★)]] |
+| 3357 | [[Harvest Tour: Flooded Forest (Guild 3★)]] |
+| 3358 | [[Field Trip (Guild 3★)]] |
+| 3359 | [[Jaggi Hunting Operations! (Guild 3★)]] |
+| 3360 | [[Mushroom Juice Dream (Guild 3★)]] |
+| 3361 | [[Sand Brute Barroth! (Guild 3★)]] |
+| 3362 | [[Pain in the Plains (Guild 3★)]] |
+| 3363 | [[The Rhenoplos Fuss (Guild 3★)]] |
+| 3364 | [[Sandy Plains Delicacy Swim!? (Guild 3★)]] |
+| 3365 | [[Save our Boat (Guild 3★)]] |
+| 3366 | [[Toxic Troublemaker (Guild 3★)]] |
+| 3367 | [[Quick and Strong Bulldrome! (Guild 3★)]] |
+| 3368 | [[No Love for Ludroth (Guild 3★)]] |
+| 3369 | [[Goldenfish Gift (Guild 3★)]] |
+| 3370 | [[Qurupeco Bird Hunting! (Guild 3★)]] |
+| 3371 | [[My Lord's Errand (Guild 3★)]] |
+| 3372 | [[Not Easy Being Gray (Guild 3★)]] |
+| 3373 | [[Feast of the Flying Beetle (Guild 3★)]] |
+| ... | ... |
