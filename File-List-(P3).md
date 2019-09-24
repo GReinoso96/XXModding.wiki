@@ -6,7 +6,7 @@
 | 2844 | [[P3 Quest: Prescription Pick-Up (Village 1★)]] |
 | 2845 | [[P3 Quest: Jaggi Takedown (Village 1★)]] |
 | 2846 | [[P3 Quest: Bully the Bullfango (Village 1★)]] |
-| 2857 | [[P3 Quest: Harbinger of Terror (Village 1★)]] |
+| 2847 | [[P3 Quest: Harbinger of Terror (Village 1★)]] |
 | ... | ... |
 | 2907 | [[P3 Quest: Harvest Tour: Misty Peaks (Village 2★)]] |
 | 2908 | [[P3 Quest: Harvest Tour: Sandy Plains (Village 2★)]] |
@@ -63,7 +63,7 @@
 | 3048 | [[P3 Quest: Field Study (Village 4★)]] |
 | 3049 | [[P3 Quest: Roll the Uroktor (Village 4★)]] |
 | 3050 | [[P3 Quest: Poison Rain (Village 4★)]] |
-| 3052 | [[P3 Quest: Hidden Coal (Village 4★)]] |
+| 3051 | [[P3 Quest: Hidden Coal (Village 4★)]] |
 | ... | ... |
 | 3099 | [[P3 Quest: Howl at the Moon (Village 5★)]] |
 | 3100 | [[P3 Quest: Hungry Eyes (Village 5★)]] |
