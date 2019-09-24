@@ -97,6 +97,8 @@
 | 3174 | [[P3 Quest: Fast Lightning Defense (Village 6★)]] |
 | 3175 | [[P3 Quest: Sandy Plains Aid Request (Village 6★)]] |
 | 3176 | [[P3 Quest: The Twin Flames (Village 6★)]] |
+| 3177 | [[P3 Quest: Rumble in the Great Desert (Village 6★)]] |
+| 3178 | [[P3 Quest: The Last Supper (Village 6★)]] |
 | ... | ... |
 | 3227 | [[P3 Quest: Arzuros Erosion (Guild 1★)]] |
 | 3228 | [[P3 Quest: Hard, Rush, Charge Bullfango! (Guild 1★)]] |
