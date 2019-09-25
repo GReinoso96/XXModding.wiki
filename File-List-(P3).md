@@ -146,3 +146,28 @@
 | 3372 | [[P3 Quest: Not Easy Being Gray (Guild 3★)]] |
 | 3373 | [[P3 Quest: Feast of the Flying Beetle (Guild 3★)]] |
 | ... | ... |
+| 3419 | [[P3 Quest: Harvest Tour: Deserted Island (Guild 4★)]] |
+| 3420 | [[P3 Quest: Harvest Tour: Tundra (Guild 4★)]] |
+| 3421 | [[P3 Quest: Harvest Tour: Volcano (Guild 4★)]] |
+| 3422 | [[P3 Quest: Rathian's Wrath (Guild 4★)]] |
+| 3423 | [[P3 Quest: Hungry Eyes (Guild 4★)]] |
+| 3424 | [[P3 Quest: Noisy Neighbor (Guild 4★)]] |
+| 3425 | [[P3 Quest: Bullfango Brigade (Guild 4★)]] |
+| 3426 | [[P3 Quest: Rockslide (Guild 4★)]] |
+| 3427 | [[P3 Quest: The Desert Gourmand (Guild 4★)]] |
+| 3428 | [[P3 Quest: Crystal Bone Request! (Guild 4★)]] |
+| 3429 | [[P3 Quest: Jumping At Shadows (Guild 4★)]] |
+| 3430 | [[P3 Quest: Reel in a Rathian (Guild 4★)]] |
+| 3431 | [[P3 Quest: The Snowbound Slider (Guild 4★)]] |
+| 3432 | [[P3 Quest: Sleep-Inducing Pallor (Guild 4★)]] |
+| 3433 | [[P3 Quest: Poison Wyvern, Gigginox! (Guild 4★)]] |
+| 3434 | [[P3 Quest: Ice Fanged Beast Barioth! (Guild 4★)]] |
+| 3435 | [[P3 Quest: Advance! Tundra Expedition (Guild 4★)]] |
+| 3436 | [[P3 Quest: Cold Stones (Guild 4★)]] |
+| 3437 | [[P3 Quest: Conference! Poponotan Fair? (Guild 4★)]] |
+| 3438 | [[P3 Quest: Walk 'N' Roll (Guild 4★)]] |
+| 3439 | [[P3 Quest: Strong Poison from the Volcano (Guild 4★)]] |
+| 3440 | [[P3 Quest: The Volcano's Fury! (Guild 4★)]] |
+| 3441 | [[P3 Quest: Beware of the Beasts! (Guild 4★)]] |
+| 3442 | [[P3 Quest: Raise the Drill! Burning Coal! (Guild 4★)]] |
+| ... | ... |
