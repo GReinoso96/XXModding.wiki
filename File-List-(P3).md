@@ -4,6 +4,7 @@
 | ----- | ----- |
 | 0017 | Main text strings |
 | ... | ... |
+| Quest IDs | Quest Title (Locale #★) |
 | 2843 | [[P3 Quest: Harvest 'Shroom (Village 1★)]] |
 | 2844 | [[P3 Quest: Prescription Pick-Up (Village 1★)]] |
 | 2845 | [[P3 Quest: Jaggi Takedown (Village 1★)]] |
@@ -125,23 +126,23 @@
 | 3301 | [[P3 Quest: The Snowbound Slider (Guild 2★)]] |
 | 3302 | [[P3 Quest: Cold Stones (Guild 2★)]] |
 | ... | ... |
-| 3355 | [[Harvest Tour: Misty Peaks (Guild 3★)]] |
-| 3356 | [[Harvest Tour: Sandy Plains (Guild 3★)]] |
-| 3357 | [[Harvest Tour: Flooded Forest (Guild 3★)]] |
-| 3358 | [[Field Trip (Guild 3★)]] |
-| 3359 | [[Jaggi Hunting Operations! (Guild 3★)]] |
-| 3360 | [[Mushroom Juice Dream (Guild 3★)]] |
-| 3361 | [[Sand Brute Barroth! (Guild 3★)]] |
-| 3362 | [[Pain in the Plains (Guild 3★)]] |
-| 3363 | [[The Rhenoplos Fuss (Guild 3★)]] |
-| 3364 | [[Sandy Plains Delicacy Swim!? (Guild 3★)]] |
-| 3365 | [[Save our Boat (Guild 3★)]] |
-| 3366 | [[Toxic Troublemaker (Guild 3★)]] |
-| 3367 | [[Quick and Strong Bulldrome! (Guild 3★)]] |
-| 3368 | [[No Love for Ludroth (Guild 3★)]] |
-| 3369 | [[Goldenfish Gift (Guild 3★)]] |
-| 3370 | [[Qurupeco Bird Hunting! (Guild 3★)]] |
-| 3371 | [[My Lord's Errand (Guild 3★)]] |
-| 3372 | [[Not Easy Being Gray (Guild 3★)]] |
-| 3373 | [[Feast of the Flying Beetle (Guild 3★)]] |
+| 3355 | [[P3 Quest: Harvest Tour: Misty Peaks (Guild 3★)]] |
+| 3356 | [[P3 Quest: Harvest Tour: Sandy Plains (Guild 3★)]] |
+| 3357 | [[P3 Quest: Harvest Tour: Flooded Forest (Guild 3★)]] |
+| 3358 | [[P3 Quest: Field Trip (Guild 3★)]] |
+| 3359 | [[P3 Quest: Jaggi Hunting Operations! (Guild 3★)]] |
+| 3360 | [[P3 Quest: Mushroom Juice Dream (Guild 3★)]] |
+| 3361 | [[P3 Quest: Sand Brute Barroth! (Guild 3★)]] |
+| 3362 | [[P3 Quest: Pain in the Plains (Guild 3★)]] |
+| 3363 | [[P3 Quest: The Rhenoplos Fuss (Guild 3★)]] |
+| 3364 | [[P3 Quest: Sandy Plains Delicacy Swim!? (Guild 3★)]] |
+| 3365 | [[P3 Quest: Save our Boat (Guild 3★)]] |
+| 3366 | [[P3 Quest: Toxic Troublemaker (Guild 3★)]] |
+| 3367 | [[P3 Quest: Quick and Strong Bulldrome! (Guild 3★)]] |
+| 3368 | [[P3 Quest: No Love for Ludroth (Guild 3★)]] |
+| 3369 | [[P3 Quest: Goldenfish Gift (Guild 3★)]] |
+| 3370 | [[P3 Quest: Qurupeco Bird Hunting! (Guild 3★)]] |
+| 3371 | [[P3 Quest: My Lord's Errand (Guild 3★)]] |
+| 3372 | [[P3 Quest: Not Easy Being Gray (Guild 3★)]] |
+| 3373 | [[P3 Quest: Feast of the Flying Beetle (Guild 3★)]] |
 | ... | ... |
