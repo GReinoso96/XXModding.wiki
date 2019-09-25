@@ -171,7 +171,26 @@
 | 3441 | [[P3 Quest: Beware of the Beasts! (Guild 4★)]] |
 | 3442 | [[P3 Quest: Raise the Drill! Burning Coal! (Guild 4★)]] |
 | ... | ... |
-|3483 | [[P3 Quest: (Guild 5★)]] |
-|3483 | [[P3 Quest: (Guild 5★)]] |
-|3483 | [[P3 Quest: (Guild 5★)]] |
-|3483 | [[P3 Quest: (Guild 5★)]] |
+|3483 | [[P3 Quest: Hunt Before the Hunt! (Guild 5★)]] |
+|3484 | [[P3 Quest: Behind the Scenes of a Moon (Guild 5★)]] |
+|3485 | [[P3 Quest: Hunt the Wyvern on Desert (Guild 5★)]] |
+|3486 | [[P3 Quest: Interception Against Tigrex (Guild 5★)]] |
+|3487 | [[P3 Quest: Trickster Chase! (Guild 5★)]] |
+|3488 | [[P3 Quest: Assault and Sand Brute! (Guild 5★)]] |
+|3489 | [[P3 Quest: Duramboros Watershed (Guild 5★)]] |
+|3490 | [[P3 Quest: Dark Wind Twins (Guild 5★)]] |
+|3491 | [[P3 Quest: Warrior's Hunt (Guild 5★)]] |
+|3492 | [[P3 Quest: Hunt the King of the Skies! (Guild 5★)]] |
+|3493 | [[P3 Quest: Meeting of Heaven and Earth! (Guild 5★)]] |
+|3494 | [[P3 Quest: Tigrex Frozen Roar (Guild 5★)]] |
+|3495 | [[P3 Quest: Gale and Poison (Guild 5★)]] |
+|3496 | [[P3 Quest: A Beast Lives in a Sea of Fire! (Guild 5★)]] |
+|3497 | [[P3 Quest: Volcano Bursting in Flames! (Guild 5★)]] |
+|3498 | [[P3 Quest: Sand Brutes in the Desert! (Guild 5★)]] |
+|3499 | [[P3 Quest: Those Living in the Forest (Guild 5★)]] |
+|3500 | [[P3 Quest: The Desert Eating Championship (Guild 5★)]] |
+|3501 | [[P3 Quest: Island Forest (Guild 5★)]] |
+|3502 | [[P3 Quest: The Battle in the Volcano (Guild 5★)]] |
+|3503 | [[P3 Quest: Collection of Giant Beasts (Guild 5★)]] |
+|3504 | [[P3 Quest: The Festival of Fear (Guild 5★)]] |
+| ... | ... |
