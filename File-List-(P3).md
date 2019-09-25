@@ -171,3 +171,7 @@
 | 3441 | [[P3 Quest: Beware of the Beasts! (Guild 4★)]] |
 | 3442 | [[P3 Quest: Raise the Drill! Burning Coal! (Guild 4★)]] |
 | ... | ... |
+|3483 | [[P3 Quest: (Guild 5★)]] |
+|3483 | [[P3 Quest: (Guild 5★)]] |
+|3483 | [[P3 Quest: (Guild 5★)]] |
+|3483 | [[P3 Quest: (Guild 5★)]] |
