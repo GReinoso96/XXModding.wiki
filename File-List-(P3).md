@@ -215,26 +215,200 @@
 | 3441 | [[P3 Quest: Beware of the Beasts! (Guild 4★)]] |
 | 3442 | [[P3 Quest: Raise the Drill! Burning Coal! (Guild 4★)]] |
 | ... | ... |
-|3483 | [[P3 Quest: Hunt Before the Hunt! (Guild 5★)]] |
-|3484 | [[P3 Quest: Behind the Scenes of a Moon (Guild 5★)]] |
-|3485 | [[P3 Quest: Hunt the Wyvern on Desert (Guild 5★)]] |
-|3486 | [[P3 Quest: Interception Against Tigrex (Guild 5★)]] |
-|3487 | [[P3 Quest: Trickster Chase! (Guild 5★)]] |
-|3488 | [[P3 Quest: Assault and Sand Brute! (Guild 5★)]] |
-|3489 | [[P3 Quest: Duramboros Watershed (Guild 5★)]] |
-|3490 | [[P3 Quest: Dark Wind Twins (Guild 5★)]] |
-|3491 | [[P3 Quest: Warrior's Hunt (Guild 5★)]] |
-|3492 | [[P3 Quest: Hunt the King of the Skies! (Guild 5★)]] |
-|3493 | [[P3 Quest: Meeting of Heaven and Earth! (Guild 5★)]] |
-|3494 | [[P3 Quest: Tigrex Frozen Roar (Guild 5★)]] |
-|3495 | [[P3 Quest: Gale and Poison (Guild 5★)]] |
-|3496 | [[P3 Quest: A Beast Lives in a Sea of Fire! (Guild 5★)]] |
-|3497 | [[P3 Quest: Volcano Bursting in Flames! (Guild 5★)]] |
-|3498 | [[P3 Quest: Sand Brutes in the Desert! (Guild 5★)]] |
-|3499 | [[P3 Quest: Those Living in the Forest (Guild 5★)]] |
-|3500 | [[P3 Quest: The Desert Eating Championship (Guild 5★)]] |
-|3501 | [[P3 Quest: Island Forest (Guild 5★)]] |
-|3502 | [[P3 Quest: The Battle in the Volcano (Guild 5★)]] |
-|3503 | [[P3 Quest: Collection of Giant Beasts (Guild 5★)]] |
-|3504 | [[P3 Quest: The Festival of Fear (Guild 5★)]] |
+| 3483 | [[P3 Quest: Hunt Before the Hunt! (Guild 5★)]] |
+| 3484 | [[P3 Quest: Behind the Scenes of a Moon (Guild 5★)]] |
+| 3485 | [[P3 Quest: Hunt the Wyvern on Desert (Guild 5★)]] |
+| 3486 | [[P3 Quest: Interception Against Tigrex (Guild 5★)]] |
+| 3487 | [[P3 Quest: Trickster Chase! (Guild 5★)]] |
+| 3488 | [[P3 Quest: Assault and Sand Brute! (Guild 5★)]] |
+| 3489 | [[P3 Quest: Duramboros Watershed (Guild 5★)]] |
+| 3490 | [[P3 Quest: Dark Wind Twins (Guild 5★)]] |
+| 3491 | [[P3 Quest: Warrior's Hunt (Guild 5★)]] |
+| 3492 | [[P3 Quest: Hunt the King of the Skies! (Guild 5★)]] |
+| 3493 | [[P3 Quest: Meeting of Heaven and Earth! (Guild 5★)]] |
+| 3494 | [[P3 Quest: Tigrex Frozen Roar (Guild 5★)]] |
+| 3495 | [[P3 Quest: Gale and Poison (Guild 5★)]] |
+| 3496 | [[P3 Quest: A Beast Lives in a Sea of Fire! (Guild 5★)]] |
+| 3497 | [[P3 Quest: Volcano Bursting in Flames! (Guild 5★)]] |
+| 3498 | [[P3 Quest: Sand Brutes in the Desert! (Guild 5★)]] |
+| 3499 | [[P3 Quest: Those Living in the Forest (Guild 5★)]] |
+| 3500 | [[P3 Quest: The Desert Eating Championship (Guild 5★)]] |
+| 3501 | [[P3 Quest: Island Forest (Guild 5★)]] |
+| 3502 | [[P3 Quest: The Battle in the Volcano (Guild 5★)]] |
+| 3503 | [[P3 Quest: Collection of Giant Beasts (Guild 5★)]] |
+| 3504 | [[P3 Quest: The Festival of Fear (Guild 5★)]] |
 | ... | ... |
+| ... | ... |
+| Stages | Stage -Time- (Area #) |
+| 4878 | Deserted Island -Day- (Camp)|
+| 4880 | Deserted Island -Day- (01)|
+| 4882 | Deserted Island -Day- (03)|
+| 4884 | Deserted Island -Day- (02)|
+| 4886 | Deserted Island -Day- (07)|
+| 4888 | Deserted Island -Day- (05)|
+| 4890 | Deserted Island -Day- (09)|
+| 4896 | Deserted Island -Day- (06)|
+| 4898 | Deserted Island -Day- (08)|
+| 4900 | Deserted Island -Day- (04)|
+| 4902 | Deserted Island -Day- (10)|
+| ... | ... |
+| 4904 | Sandy Plains -Day- (Camp)|
+| 4906 | Sandy Plains -Day- (01)|
+| 4908 | Sandy Plains -Day- (02)|
+| 4910 | Sandy Plains -Day- (03)|
+| 4912 | Sandy Plains -Day- (04)|
+| 4914 | Sandy Plains -Day- (05)|
+| 4916 | Sandy Plains -Day- (08)|
+| 4918 | Sandy Plains -Day- (09)|
+| 4920 | Sandy Plains -Day- (10)|
+| 4922 | Sandy Plains -Day- (07)|
+| 4924 | Sandy Plains -Day- (11)|
+| 4926 | Sandy Plains -Day- (06)|
+| ... | ... |
+| 4928 | Flooded Forest -Day- (Camp)|
+| 4930 | Flooded Forest -Day- (01)|
+| 4932 | Flooded Forest -Day- (03)|
+| 4934 | Flooded Forest -Day- (04)|
+| 4936 | Flooded Forest -Day- (05)|
+| 4938 | Flooded Forest -Day- (02)|
+| 4940 | Flooded Forest -Day- (08)|
+| 4942 | Flooded Forest -Day- (07)|
+| 4944 | Flooded Forest -Day- (06)|
+| 4946 | Flooded Forest -Day- (09)|
+| 4948 | Flooded Forest -Day- (10)|
+| ... | ... |
+| 4950 | Tundra -Day- (Camp)|
+| 4952 | Tundra -Day- (01)|
+| 4954 | Tundra -Day- (03)|
+| 4956 | Tundra -Day- (02)|
+| 4958 | Tundra -Day- (05)|
+| 4960 | Tundra -Day- (07)|
+| 4962 | Tundra -Day- (04)|
+| 4964 | Tundra -Day- (06)|
+| 4966 | Tundra -Day- (08)|
+| 4968 | Tundra -Day- (09)|
+| ... | ... |
+| 4970 | Volcano -Day- (Camp)|
+| 4972 | Volcano -Day- (02)|
+| 4974 | Volcano -Day- (01)|
+| 4976 | Volcano -Day- (03)|
+| 4978 | Volcano -Day- (05)|
+| 4980 | Volcano -Day- (06)|
+| 4982 | Volcano -Day- (04)|
+| 4984 | Volcano -Day- (07)|
+| 4986 | Volcano -Day- (08)|
+| 4988 | Volcano -Day- (10)|
+| 4990 | Volcano -Day- (09)|
+| ... | ... |
+| 4992 | Great Desert (Camp)|
+| 4994 | Great Desert (01)|
+| 4996 | Great Desert (02)|
+| ... | ... |
+| 4998 | Lava Canyon (Camp)|
+| 5000 | Lava Canyon (01)|
+| ... | ... |
+| 5002 | Land Arena (Camp)|
+| 5004 | Land Arena (01)|
+| ... | ... |
+| 5006 | Small Arena (Camp)|
+| 5008 | Small Arena (01)|
+| ... | ... |
+| 5010 | Sacred Land (Camp)|
+| 5012 | Sacred Land (01)|
+| ... | ... |
+| 5014 | Polar Field (Camp)|
+| 5016 | Polar Field (01)|
+| ... | ... |
+| 5018 | Misty Peaks -Day- (Camp)|
+| 5020 | Misty Peaks -Day- (01)|
+| 5022 | Misty Peaks -Day- (02)|
+| 5024 | Misty Peaks -Day- (03)|
+| 5026 | Misty Peaks -Day- (04)|
+| 5028 | Misty Peaks -Day- (05)|
+| 5030 | Misty Peaks -Day- (06)|
+| 5032 | Misty Peaks -Day- (07)|
+| 5034 | Misty Peaks -Day- (08)|
+| 5036 | Misty Peaks -Day- (09)|
+| ... | ... |
+| 5038 | Sacred Pinnacle (Camp)|
+| 5040 | Sacred Pinnacle (01)|
+| ... | ... |
+| 5042 | Deserted Island -Night- (Camp)|
+| 5044 | Deserted Island -Night- (01)|
+| 5046 | Deserted Island -Night- (03)|
+| 5048 | Deserted Island -Night- (02)|
+| 5050 | Deserted Island -Night- (07)|
+| 5052 | Deserted Island -Night- (05)|
+| 5054 | Deserted Island -Night- (09)|
+| 5060 | Deserted Island -Night- (06)|
+| 5062 | Deserted Island -Night- (08)|
+| 5064 | Deserted Island -Night- (04)|
+| 5066 | Deserted Island -Night- (10)|
+| ... | ... |
+| 5068 | Sandy Plains -Night- (Camp)|
+| 5070 | Sandy Plains -Night- (01)|
+| 5072 | Sandy Plains -Night- (02)|
+| 5074 | Sandy Plains -Night- (03)|
+| 5076 | Sandy Plains -Night- (04)|
+| 5078 | Sandy Plains -Night- (05)|
+| 5080 | Sandy Plains -Night- (08)|
+| 5082 | Sandy Plains -Night- (09)|
+| 5084 | Sandy Plains -Night- (10)|
+| 5086 | Sandy Plains -Night- (07)|
+| 5088 | Sandy Plains -Night- (11)|
+| 5090 | Sandy Plains -Night- (06)|
+| ... | ... |
+| 5092 | Flooded Forest -Night- (Camp)|
+| 5094 | Flooded Forest -Night- (01)|
+| 5096 | Flooded Forest -Night- (03)|
+| 5098 | Flooded Forest -Night- (04)|
+| 5100 | Flooded Forest -Night- (05)|
+| 5102 | Flooded Forest -Night- (02)|
+| 5104 | Flooded Forest -Night- (08)|
+| 5106 | Flooded Forest -Night- (07)|
+| 5108 | Flooded Forest -Night- (06)|
+| 5110 | Flooded Forest -Night- (09)|
+| 5112 | Flooded Forest -Night- (10)|
+| ... | ... |
+| 5114 | Tundra -Night- (Camp)|
+| 5116 | Tundra -Night- (01)|
+| 5118 | Tundra -Night- (03)|
+| 5120 | Tundra -Night- (02)|
+| 5122 | Tundra -Night- (05)|
+| 5124 | Tundra -Night- (07)|
+| 5126 | Tundra -Night- (04)|
+| 5128 | Tundra -Night- (06)|
+| 5130 | Tundra -Night- (08)|
+| 5132 | Tundra -Night- (09)|
+| ... | ... |
+| 5134 | Volcano -Night- (Camp)|
+| 5136 | Volcano -Night- (02)|
+| 5138 | Volcano -Night- (01)|
+| 5140 | Volcano -Night- (03)|
+| 5142 | Volcano -Night- (05)|
+| 5144 | Volcano -Night- (06)|
+| 5146 | Volcano -Night- (04)|
+| 5148 | Volcano -Night- (07)|
+| 5150 | Volcano -Night- (08)|
+| 5152 | Volcano -Night- (10)|
+| 5154 | Volcano -Night- (09)|
+| ... | ... |
+| 5156 | Misty Peaks -Night- (Camp)|
+| 5158 | Misty Peaks -Night- (01)|
+| 5160 | Misty Peaks -Night- (02)|
+| 5162 | Misty Peaks -Night- (03)|
+| 5164 | Misty Peaks -Night- (04)|
+| 5166 | Misty Peaks -Night- (05)|
+| 5168 | Misty Peaks -Night- (06)|
+| 5170 | Misty Peaks -Night- (07)|
+| 5172 | Misty Peaks -Night- (08)|
+| 5174 | Misty Peaks -Night- (09)|
+| ... | ... |
+| ... | ... |
+| 5176 | Yokumo Village -Outside-|
+| 5178 | Yokumo Village -Inside-|
+| 5182 | Yokumo Village (exact copy of 5176)|
+| 5184 | Yokumo Village -Training School-|
+| 5186 | Yokumo Village -Farm-|
+| 5188 | Yokumo Village (exact copy of 5186)|
+| 5190 | Yokumo Village (exact copy of 5186)|
