@@ -4,6 +4,50 @@
 | ----- | ----- |
 | 0017 | Main text strings |
 | ... | ... |
+| 0132 | Female Clothes/Face/Hair/Skin |
+| 0133 | Male Clothes/Face/Hair/Skin |
+| ... | ... |
+| 0134 | ??? |
+| 0135-0258 | Female Armor Pieces - Body |
+| 0259 | ??? |
+| 0260-0383 | Female Armor Pieces - Arm |
+| 0384 | ??? |
+| 0385-0508 | Female Armor Pieces - Waist |
+| 0509 | ??? |
+| 0510-0633 | Female Armor Pieces - Leg |
+| 0634 | ??? |
+| 0635-0758 | Female Armor Pieces - Head |
+| 0759-0772 | Female Hairstyle |
+| 0773-0783 | Female Faces |
+| 0784 | ??? |
+| 0785-0908 | Male Armor Pieces - Body |
+| 0909 | ??? |
+| 0910-1033 | Female Armor Pieces - Arm |
+| 1034 | ??? |
+| 1035-1158 | Female Armor Pieces - Waist |
+| 1159 | ??? |
+| 1160-1283 | Female Armor Pieces - Leg |
+| 1284 | ??? |
+| 1285-1408 | Female Armor Pieces - Head |
+| 1409-1422 | Male Hairstyle |
+| 1423-1433 | Male Faces |
+| ... | ... |
+| 1490-1529 | Weapons - GS |
+| 1530-1568 | Weapons - SnS |
+| 1569-1607 | Weapons - HM |
+| 1608-1647 | Weapons - LC |
+| 1648-1674 | Weapons - HBG |
+| 1675-1701 | Weapons - LBG |
+| 1702-1736 | Weapons - LS |
+| 1737-1762 | Weapons - SA |
+| 1763-1795 | Weapons - GL |
+| 1796-1824 | Weapons - Bow |
+| 1825-1856 | Weapons - DB |
+| 1857-1888 | Weapons - HH |
+| ... | ... |
+| 1891 | ??? |
+| 1892 | ??? |
+| ... | ... |
 | Quest IDs | Quest Title (Locale #★) |
 | 2843 | [[P3 Quest: Harvest 'Shroom (Village 1★)]] |
 | 2844 | [[P3 Quest: Prescription Pick-Up (Village 1★)]] |
