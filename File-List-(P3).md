@@ -239,6 +239,44 @@
 | 3504 | [[P3 Quest: The Festival of Fear (Guild 5★)]] |
 | ... | ... |
 | ... | ... |
+| 4086-4094 | Village NPCs |
+| 4095-4106 | Poogie Customes |
+| 4107 | Training School Instructor |
+| 4108 | ??? |
+| 4109-4114| Palico Skin |
+| 4115-4162| Palico Armor -Body- |
+| 4163-4169| Dummy??? |
+| 4170-4217| Palico Armor -Head- |
+| 4218-4224| Dummy??? |
+| 4225-4278| Palico Weapons |
+| ... | ... |
+| ... | ... |
+| 4700 | Deserted Island -Day- Map |
+| 4701 | Sandy Plains -Day- Map |
+| 4702 | Flooded Forest -Day- Map |
+| 4703 | Tundra -Day- Map |
+| 4704 | Volcano -Day- Map |
+| 4705 | Great Desert Map |
+| 4706 | Lava Canyon Map |
+| 4707 | Land Arena Map |
+| 4708 | Small Arena Map |
+| 4709 | Sacred Land Map |
+| 4710 | Polar Field Map |
+| 4711 | Misty Peaks -Day- Map |
+| 4712 | Sacred Pinnacle Map |
+| 4713 | Deserted Island -Night- Map |
+| 4714 | Sandy Plains -Night- Map |
+| 4715 | Flooded Forest -Night- Map |
+| 4716 | Tundra -Night- Map |
+| 4717 | Volcano -Night- Map |
+| 4718 | Misty Peaks -Night- Map |
+| 4719 | Misty Peaks Training Map (1) |
+| 4720 | Misty Peaks Training Map (2) |
+| 4721 | Misty Peaks Training Map (3) |
+| 4722 | Misty Peaks Training Map (4) |
+| 4723 | Misty Peaks Training Map (5) |
+| ... | ... |
+| ... | ... |
 | Stages | Stage -Time- (Area #) |
 | 4878 | Deserted Island -Day- (Camp)|
 | 4880 | Deserted Island -Day- (01)|
@@ -412,3 +450,7 @@
 | 5186 | Yokumo Village -Farm-|
 | 5188 | Yokumo Village (exact copy of 5186)|
 | 5190 | Yokumo Village (exact copy of 5186)|
+| ... | ... |
+| ... | ... |
+| 5192-5224 | Special Effects|
+| ... | ... |
