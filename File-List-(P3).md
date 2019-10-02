@@ -239,6 +239,9 @@
 | 3504 | [[P3 Quest: The Festival of Fear (Guild 5★)]] |
 | ... | ... |
 | ... | ... |
+| 4075-4085 | UI/GUI |
+| ... | ... |
+| ... | ... |
 | 4086-4094 | Village NPCs |
 | 4095-4106 | Poogie Customes |
 | 4107 | Training School Instructor |
