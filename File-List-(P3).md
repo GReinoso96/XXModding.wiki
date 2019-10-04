@@ -48,6 +48,10 @@
 | 1891 | ??? |
 | 1892 | ??? |
 | ... | ... |
+| ... | ... |
+| 2836-2842 | Misc. String Tables |
+| ... | ... |
+| ... | ... |
 | Quest IDs | Quest Title (Locale #★) |
 | 2843 | [[P3 Quest: Harvest 'Shroom (Village 1★)]] |
 | 2844 | [[P3 Quest: Prescription Pick-Up (Village 1★)]] |
@@ -239,6 +243,9 @@
 | 3504 | [[P3 Quest: The Festival of Fear (Guild 5★)]] |
 | ... | ... |
 | ... | ... |
+| 4060-4074 | Quest related String Tables |
+| ... | ... |
+| ... | ... |
 | 4075-4085 | UI/GUI |
 | ... | ... |
 | ... | ... |
@@ -246,12 +253,15 @@
 | 4095-4106 | Poogie Customes |
 | 4107 | Training School Instructor |
 | 4108 | ??? |
-| 4109-4114| Palico Skin |
-| 4115-4162| Palico Armor -Body- |
-| 4163-4169| Dummy??? |
-| 4170-4217| Palico Armor -Head- |
-| 4218-4224| Dummy??? |
-| 4225-4278| Palico Weapons |
+| 4109-4114 | Palico Skin |
+| 4115-4162 | Palico Armor -Body- |
+| 4163-4169 | Dummy??? |
+| 4170-4217 | Palico Armor -Head- |
+| 4218-4224 | Dummy??? |
+| 4225-4278 | Palico Weapons |
+| ... | ... |
+| ... | ... |
+| 4290-4292 | NPC String Tables |
 | ... | ... |
 | ... | ... |
 | 4700 | Deserted Island -Day- Map |
@@ -460,77 +470,78 @@
 | ... | ... |
 | Monster ID | Monster name |
 | 5230 | Rathian |
-| 5233 | Rathian |
-| 5238 | Rathian |
-| 5243 | Rathian |
-| 5248 | Rathian |
-| 5253 | Rathian |
-| 5285 | Rathian |
-| 5263 | Rathian |
-| 5285 | Rathian |
-| 5275 | Rathian |
-| 5282 | Rathian |
-| 5287 | Rathian |
-| 5290 | Rathian |
-| 5293 | Rathian |
-| 5296 | Rathian |
-| 5301 | Rathian |
-| 5308 | Rathian |
-| 5311 | Rathian |
-| 5316 | Rathian |
-| 5319 | Rathian |
-| 5326 | Rathian |
-| 5333 | Rathian |
-| 5338 | Rathian |
-| 5343 | Rathian |
-| 5348 | Rathian |
-| 5355 | Rathian |
-| 5362 | Rathian |
-| 5365 | Rathian |
-| 5372 | Rathian |
-| 5379 | Rathian |
-| 5382 | Rathian |
-| 5387 | Rathian |
-| 5394 | Rathian |
-| 5401 | Rathian |
-| 5401 | Rathian |
-| 5408 | Rathian |
-| 5410 | Rathian |
-| 5415 | Rathian |
-| 5418 | Rathian |
-| 5421 | Rathian |
-| 5424 | Rathian |
-| 5429 | Rathian |
-| 5434 | Rathian |
-| 5439 | Rathian |
-| 5444 | Rathian |
-| 5449 | Rathian |
-| 5452 | Rathian |
-| 5457 | Rathian |
-| 5462 | Rathian |
-| 5465 | Rathian |
-| 5468 | Rathian |
-| 5475 | Rathian |
-| 5478 | Rathian |
-| 5481 | Rathian |
-| 5484 | Rathian |
-| 5487 | Rathian |
-| 5490 | Rathian |
-| 5493 | Rathian |
-| 5496 | Rathian |
-| 5499 | Rathian |
-| 5502 | Rathian |
-| 5502 | Rathian |
-| 5502 | Rathian |
-| 5502 | Rathian |
-| 5502 | Rathian |
-| 5502 | Rathian |
-| 5502 | Rathian |
-| 5502 | Rathian |
-| 5502 | Rathian |
-| 5502 | Rathian |
-| 5502 | Rathian |
-| 5502 | Rathian |
-| 5502 | Rathian |
-| 5502 | Rathian |
-| 5502 | Rathian |
+| 5233 | Rathalos |
+| 5238 | Qurupeco |
+| 5243 | Gigginox |
+| 5248 | Barioth |
+| 5253 | Diablos |
+| 5258 | Deviljho |
+| 5263 | Barroth |
+| 5268 | Uragaan |
+| 5275 | Jaggi |
+| 5282 | Jaggia |
+| 5287 | Great Jaggi |
+| 5290 | Baggi |
+| 5293 | Great Baggi |
+| 5296 | Gold Rathian |
+| 5301 | Royal Ludroth |
+| 5308 | Ludroth |
+| 5311 | Silver Rathalos |
+| 5316 | Agnaktor |
+| 5319 | Black Diablos |
+| 5326 | Uroktor |
+| 5333 | Delex |
+| 5338 | Brute Tigrex |
+| 5343 | Alatreon |
+| 5348 | Jhen Mohran |
+| 5355 | Giggi |
+| 5362 | Aptonoth |
+| 5365 | Popo |
+| 5372 | Rhenoplos |
+| 5379 | Felyne |
+| 5382 | Melynx |
+| 5387 | Green Nargacuga |
+| 5394 | Altaroth |
+| 5401 | Kelbi |
+| 5408 | Gigginox Egg |
+| 5410 | dummy |
+| 5415 | Bnahabra 1 |
+| 5418 | Bnahabra 2 |
+| 5421 | Bnahabra 3 |
+| 5424 | Bnahabra 4 |
+| 5429 | Zinogre |
+| 5434 | Amatsu |
+| 5439 | Arzuros |
+| 5444 | Lagombi |
+| 5449 | Volvidon |
+| 5452 | Great Wroggi |
+| 5457 | Duramboros |
+| 5462 | Nibelsnarf |
+| 5465 | Wroggi |
+| 5468 | Slagtoth 1 |
+| 5475 | Gargwa |
+| 5478 | Crimson Qurupeco |
+| 5481 | Baleful Gigginox |
+| 5484 | Sand Barioth |
+| 5487 | Jade Barroth |
+| 5490 | Steel Uragaan |
+| 5493 | Purple Ludroth |
+| 5496 | Glacial Agnaktor |
+| 5499 | Tigrex |
+| 5502 | Nargacuga |
+| 5507 | Akantor |
+| 5512 | Ukanlos |
+| 5517 | Bulldrome |
+| 5524 | Bullfango |
+| 5527 | Anteka |
+| 5530 | Cart Felyne (npc) |
+| 5537 | Delivery Felyne (npc) |
+| 5544 | Veggie Elder (npc) |
+| 5547 | Slagtoth 2 |
+| 5554 | Rocks 1|
+| 5557 | Rocks 2 |
+| 5560 | Rocks 3 |
+| 5563 | Rocks 4 |
+| 5566 | Rocks 5 |
+| 5569 | Rocks 6 |
+| ... | ... |
