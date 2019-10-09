@@ -22,13 +22,13 @@
 | 0784 | ??? |
 | 0785-0908 | Male Armor Pieces - Body |
 | 0909 | ??? |
-| 0910-1033 | Female Armor Pieces - Arm |
+| 0910-1033 | Male Armor Pieces - Arm |
 | 1034 | ??? |
-| 1035-1158 | Female Armor Pieces - Waist |
+| 1035-1158 | Male Armor Pieces - Waist |
 | 1159 | ??? |
-| 1160-1283 | Female Armor Pieces - Leg |
+| 1160-1283 | Male Armor Pieces - Leg |
 | 1284 | ??? |
-| 1285-1408 | Female Armor Pieces - Head |
+| 1285-1408 | Male Armor Pieces - Head |
 | 1409-1422 | Male Hairstyle |
 | 1423-1433 | Male Faces |
 | ... | ... |
