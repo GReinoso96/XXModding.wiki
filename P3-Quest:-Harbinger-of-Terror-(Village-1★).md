@@ -4,7 +4,7 @@
 | --- | --- |
 | Quest ID | 105 |
 | Title | Harbinger of Terror |
-| Locale | Village 1★ ||
+| Locale | Village 1★ |
 | Client | Worried Old Traveller |
 | Description | I regularly visit the Misty<br/>Peaks to collect Royal Honey.<br/>Recently I heard a scary sound<br/>approaching behind me. I ran<br/>and hid! I can't go out again<br/>until the culprit has been<br/>found. |
 | Objective | Deliver 5 [[Royal Honey]] |
