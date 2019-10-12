@@ -266,6 +266,41 @@
 | 3568 | [[P3 Quest: Qurupeco Bird Hunting! (Guild 6★)]] |
 | 3569 | [[P3 Quest: Concerto Board (Guild 6★)]] |
 | ... | ... |
+| 3611 | [[P3 Quest: Harvest Tour: Tundra (Guild 7★)]] |
+| 3612 | [[P3 Quest: Harvest Tour: Volcano (Guild 7★)]] |
+| 3613 | [[P3 Quest: Narg at Night (Guild 7★)]] |
+| 3614 | [[P3 Quest: Rathian's Wrath (Guild 7★)]] |
+| 3615 | [[P3 Quest: Rockslide (Guild 7★)]] |
+| 3616 | [[P3 Quest: The Desert Gourmand (Guild 7★)]] |
+| 3617 | [[P3 Quest: Sandwiched In Between (Guild 7★)]] |
+| 3618 | [[P3 Quest: Tornado Fangs (Guild 7★)]] |
+| 3619 | [[P3 Quest: Chasing the Trickster!! (Guild 7★)]] |
+| 3620 | [[P3 Quest: In The Dark - A Fast Shadow (Guild 7★)]] |
+| 3621 | [[P3 Quest: Blooming Flooded Forest (Guild 7★)]] |
+| 3622 | [[P3 Quest: Reel in a Rathian (Guild 7★)]] |
+| 3623 | [[P3 Quest: Hunt The King Of The Sky! (Guild 7★)]] |
+| 3624 | [[P3 Quest: Green Gale (Guild 7★)]] |
+| 3625 | [[P3 Quest: Jaggia Mop Up Operation (Guild 7★)]] |
+| 3626 | [[P3 Quest: Elegy Of Blue And White (Guild 7★)]] |
+| 3627 | [[P3 Quest: The Creeping Venom (Guild 7★)]] |
+| 3628 | [[P3 Quest: Ripped At The Seems (Guild 7★)]] |
+| 3629 | [[P3 Quest: Fatal Poison Research (Guild 7★)]] |
+| 3630 | [[P3 Quest: Fanged Wyvern, Barioth! (Guild 7★)]] |
+| 3631 | [[P3 Quest: Snowfield's Snow Damper (Guild 7★)]] |
+| 3632 | [[P3 Quest: Tundra Front - Block Of Ice! (Guild 7★)]] |
+| 3633 | [[P3 Quest: Tundra Expedition! (Guild 7★)]] |
+| 3634 | [[P3 Quest: Red Paralysis, Red Poison (Guild 7★)]] |
+| 3635 | [[P3 Quest: The Volcano's Fury! (Guild 7★)]] |
+| 3636 | [[P3 Quest: Elegy Of Blue And White (Guild 7★)]] |
+| 3638 | [[P3 Quest: Pyroclastic Track (Guild 7★)]] |
+| 3639 | [[P3 Quest: Watch Your Step! (Guild 7★)]] |
+| 3640 | [[P3 Quest: Dogs Of The Hell Tribe (Guild 7★)]] |
+| 3641 | [[P3 Quest: Ninja Of The Misty Peaks (Guild 7★)]] |
+| 3642 | [[P3 Quest: Continuous Island Warfare (Guild 7★)]] |
+| 3643 | [[P3 Quest: Much To Fear (Guild 7★)]] |
+| 3644 | [[P3 Quest: Hell Of A Snowball Fight (Guild 7★)]] |
+| 3645 | [[P3 Quest: Clobbering Time! (Guild 7★)]] |
+| ... | ... |
 | ... | ... |
 | 4060-4074 | Quest related String Tables |
 | ... | ... |
