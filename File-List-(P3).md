@@ -1,4 +1,4 @@
-# P3rd HD
+# MP3rd HD
 
 | File ID | Description |
 | ----- | ----- |
@@ -32,6 +32,10 @@
 | 1409-1422 | Male Hairstyle |
 | 1423-1433 | Male Faces |
 | ... | ... |
+
+# MHP3rd Weapons
+|File ID | Description |
+| --- | --- |
 | 1490-1529 | Weapons - GS |
 | 1530-1568 | Weapons - SnS |
 | 1569-1607 | Weapons - HM |
@@ -51,8 +55,10 @@
 | ... | ... |
 | 2836-2842 | Misc. String Tables |
 | ... | ... |
-| ... | ... |
+
+# MHP3rd Quests
 | Quest IDs | Quest Title (Locale #★) |
+| --- | --- |
 | 2843 | [[P3 Quest: Harvest 'Shroom (Village 1★)]] |
 | 2844 | [[P3 Quest: Prescription Pick-Up (Village 1★)]] |
 | 2845 | [[P3 Quest: Jaggi Takedown (Village 1★)]] |
@@ -345,6 +351,10 @@
 | 4060-4074 | Quest related String Tables |
 | ... | ... |
 | ... | ... |
+
+# Misc (Work in progress)
+|File ID | Description |
+| --- | --- |
 | 4075-4085 | UI/GUI |
 | ... | ... |
 | ... | ... |
@@ -567,7 +577,10 @@
 | 5192-5224 | Special Effects|
 | ... | ... |
 | ... | ... |
+
+# MHP3rd Monsters
 | Monster ID | Monster name |
+| --- | --- |
 | 5230 | Rathian |
 | 5233 | Rathalos |
 | 5238 | Qurupeco |
