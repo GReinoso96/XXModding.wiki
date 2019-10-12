@@ -1,6 +1,12 @@
 <table>
-<tr><th>Data</th><th>Items</th></tr>
-<tr><td>
+
+<tr>
+  <th>Data</th> 
+  <th>Items</th>
+</tr>
+
+<tr>
+  <td>
 
 | Data | Description |
 | --- | --- |
@@ -14,7 +20,8 @@
 | AI Difficulty | Base (Bosses)<br />Base (Minions) |
 | Level | 1★ |
 
-</td><td>
+  </td>
+  <td>
 
 | Supply Items | Amount |
 | --- | --- |
@@ -35,4 +42,7 @@
 | - | - | - |
 | Reward Quantity (Min-Max) | 3 | 4 |
 
-</td></tr> </table>
+  </td>
+</tr> 
+
+</table>
