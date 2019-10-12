@@ -57,6 +57,8 @@
 | ... | ... |
 
 # MHP3rd Quests
+
+## Village 1★
 | Quest IDs | Quest Title (Locale #★) |
 | --- | --- |
 | 2843 | [[P3 Quest: Harvest 'Shroom (Village 1★)]] |
@@ -65,6 +67,10 @@
 | 2846 | [[P3 Quest: Bully the Bullfango (Village 1★)]] |
 | 2847 | [[P3 Quest: Harbinger of Terror (Village 1★)]] |
 | ... | ... |
+
+## Village 2★
+| Quest IDs | Quest Title (Locale #★) |
+| --- | --- |
 | 2907 | [[P3 Quest: Harvest Tour: Misty Peaks (Village 2★)]] |
 | 2908 | [[P3 Quest: Harvest Tour: Sandy Plains (Village 2★)]] |
 | 2909 | [[P3 Quest: Harvest Tour: Flooded Forest (Village 2★)]] |
@@ -84,6 +90,10 @@
 | 2923 | [[P3 Quest: Poisonous Wroggi (Village 2★)]] |
 | 2924 | [[P3 Quest: Hair of the Dog (Village 2★)]] |
 | ... | ... |
+
+## Village 3★
+| Quest IDs | Quest Title (Locale #★) |
+| --- | --- |
 | 2971 | [[P3 Quest: Harvest Tour: Deserted Island (Village 3★)]] |
 | 2972 | [[P3 Quest: Harvest Tour: Tundra (Village 3★)]] |
 | 2973 | [[P3 Quest: Dancing Qurupeco (Village 3★)]] |
@@ -104,6 +114,10 @@
 | 2988 | [[P3 Quest: Hypnotic Blue (Village 3★)]] |
 | 2989 | [[P3 Quest: Designer Antlers (Village 3★)]] |
 | ... | ... |
+
+## Village 4★
+| Quest IDs | Quest Title (Locale #★) |
+| --- | --- |
 | 3035 | [[P3 Quest: Harvest Tour: Volcano (Village 4★)]] |
 | 3036 | [[P3 Quest: Dancing at Misty Peaks!?! (Village 4★)]] |
 | 3037 | [[P3 Quest: Rockslide (Village 4★)]] |
@@ -122,6 +136,10 @@
 | 3050 | [[P3 Quest: Poison Rain (Village 4★)]] |
 | 3051 | [[P3 Quest: Hidden Coal (Village 4★)]] |
 | ... | ... |
+
+## Village 5★
+| Quest IDs | Quest Title (Locale #★) |
+| --- | --- |
 | 3099 | [[P3 Quest: Howl at the Moon (Village 5★)]] |
 | 3100 | [[P3 Quest: Hungry Eyes (Village 5★)]] |
 | 3101 | [[P3 Quest: Jumping at Shadows (Village 5★)]] |
@@ -140,6 +158,10 @@
 | 3114 | [[P3 Quest: A Fight Without Honor! (Village 5★)]] |
 | 3115 | [[P3 Quest: Island Visitor (Village 5★)]] |
 | ... | ... |
+
+## Village 6★
+| Quest IDs | Quest Title (Locale #★) |
+| --- | --- |
 | 3163 | [[P3 Quest: Hammer Time (Village 6★)]] |
 | 3164 | [[P3 Quest: Horned Wyvern Hunt (Village 6★)]] |
 | 3165 | [[P3 Quest: Tigrex Interception (Village 6★)]] |
@@ -157,6 +179,10 @@
 | 3177 | [[P3 Quest: Rumble in the Great Desert (Village 6★)]] |
 | 3178 | [[P3 Quest: The Last Supper (Village 6★)]] |
 | ... | ... |
+
+## Guild 1★
+| Quest IDs | Quest Title (Locale #★) |
+| --- | --- |
 | 3227 | [[P3 Quest: Arzuros Erosion (Guild 1★)]] |
 | 3228 | [[P3 Quest: Hard, Rush, Charge Bullfango! (Guild 1★)]] |
 | 3229 | [[P3 Quest: Field Trip (Guild 1★)]] |
@@ -167,6 +193,10 @@
 | 3234 | [[P3 Quest: Poison Wroggi (Guild 1★)]] |
 | 3235 | [[P3 Quest: Unique Mushroom Feast (Guild 1★)]] |
 | ... | ... |
+
+## Guild 2★
+| Quest IDs | Quest Title (Locale #★) |
+| --- | --- |
 | 3291 | [[P3 Quest: Violent Carnival (Guild 2★)]] |
 | 3292 | [[P3 Quest: Jaggia Extermination! (Guild 2★)]] |
 | 3293 | [[P3 Quest: Sand Brute Barroth! (Guild 2★)]] |
@@ -180,6 +210,10 @@
 | 3301 | [[P3 Quest: The Snowbound Slider (Guild 2★)]] |
 | 3302 | [[P3 Quest: Cold Stones (Guild 2★)]] |
 | ... | ... |
+
+## Guild 3★
+| Quest IDs | Quest Title (Locale #★) |
+| --- | --- |
 | 3355 | [[P3 Quest: Harvest Tour: Misty Peaks (Guild 3★)]] |
 | 3356 | [[P3 Quest: Harvest Tour: Sandy Plains (Guild 3★)]] |
 | 3357 | [[P3 Quest: Harvest Tour: Flooded Forest (Guild 3★)]] |
@@ -200,6 +234,10 @@
 | 3372 | [[P3 Quest: Not Easy Being Gray (Guild 3★)]] |
 | 3373 | [[P3 Quest: Feast of the Flying Beetle (Guild 3★)]] |
 | ... | ... |
+
+## Guild 4★
+| Quest IDs | Quest Title (Locale #★) |
+| --- | --- |
 | 3419 | [[P3 Quest: Harvest Tour: Deserted Island (Guild 4★)]] |
 | 3420 | [[P3 Quest: Harvest Tour: Tundra (Guild 4★)]] |
 | 3421 | [[P3 Quest: Harvest Tour: Volcano (Guild 4★)]] |
@@ -225,6 +263,10 @@
 | 3441 | [[P3 Quest: Beware of the Beasts! (Guild 4★)]] |
 | 3442 | [[P3 Quest: Raise the Drill! Burning Coal! (Guild 4★)]] |
 | ... | ... |
+
+## Guild 5★
+| Quest IDs | Quest Title (Locale #★) |
+| --- | --- |
 | 3483 | [[P3 Quest: Hunt Before the Hunt! (Guild 5★)]] |
 | 3484 | [[P3 Quest: Behind the Scenes of a Moon (Guild 5★)]] |
 | 3485 | [[P3 Quest: Hunt the Wyvern on Desert (Guild 5★)]] |
@@ -248,6 +290,10 @@
 | 3503 | [[P3 Quest: Collection of Giant Beasts (Guild 5★)]] |
 | 3504 | [[P3 Quest: The Festival of Fear (Guild 5★)]] |
 | ... | ... |
+
+## Guild 6★
+| Quest IDs | Quest Title (Locale #★) |
+| --- | --- |
 | 3547 | [[P3 Quest: Harvest Tour: Misty Peaks (Guild 6★)]] |
 | 3548 | [[P3 Quest: Harvest Tour: Sandy Plains (Guild 6★)]] |
 | 3549 | [[P3 Quest: Harvest Tour: Flooded Forest (Guild 6★)]] |
@@ -272,6 +318,10 @@
 | 3568 | [[P3 Quest: Qurupeco Bird Hunting! (Guild 6★)]] |
 | 3569 | [[P3 Quest: Concerto Board (Guild 6★)]] |
 | ... | ... |
+
+## Guild 7★
+| Quest IDs | Quest Title (Locale #★) |
+| --- | --- |
 | 3611 | [[P3 Quest: Harvest Tour: Tundra (Guild 7★)]] |
 | 3612 | [[P3 Quest: Harvest Tour: Volcano (Guild 7★)]] |
 | 3613 | [[P3 Quest: Narg at Night (Guild 7★)]] |
@@ -307,6 +357,10 @@
 | 3644 | [[P3 Quest: Hell Of A Snowball Fight (Guild 7★)]] |
 | 3645 | [[P3 Quest: Clobbering Time! (Guild 7★)]] |
 | ... | ... |
+
+## Guild 8★
+| Quest IDs | Quest Title (Locale #★) |
+| --- | --- |
 | 3675 | [[P3 Quest: Pair of Thunderous Roars (Guild 8★)]] |
 | 3676 | [[P3 Quest: Mountain Beast, It Moves! (Guild 8★)]] |
 | 3677 | [[P3 Quest: Reinforcement Request (Guild 8★)]] |
