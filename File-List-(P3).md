@@ -430,7 +430,19 @@
 | 3757 | [[P3 Quest: Switch Axe Mastery ]] |
 | 3758 | [[P3 Quest: Light Bowgun Mastery ]] |
 | 3759 | [[P3 Quest: Heavy Bowgun Mastery ]] |
-| 3759 | [[P3 Quest: Bow Mastery ]] |
+| 3760 | [[P3 Quest: Bow Mastery ]] |
+| ... | ... |
+
+## Group Training
+| Quest IDs | Quest Title |
+| --- | --- |
+| 3803 | [[P3 Quest: Arzuros Training ]] |
+| 3804 | [[P3 Quest: Lagombi Training ]] |
+| 3805 | [[P3 Quest: Nibelsnarf Training ]] |
+| 3806 | [[P3 Quest: Purple Royal Ludroth Training ]] |
+| 3807 | [[P3 Quest: Sand Barioth Training ]] |
+| 3808 | [[P3 Quest: Duramboros Training ]] |
+| ... | ... |
 
 ## Quest String Tables
 | File ID | Description |
