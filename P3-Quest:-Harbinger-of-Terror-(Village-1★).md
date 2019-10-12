@@ -65,7 +65,7 @@
 | 7 | [[Ivy]] | 2 | 12% |
 | 8 | [[Armor Sphere]] | 1 | 4% |
 
-### Bonus Reward
+### [[Bonus Reward]]
 #### Bonus Table 1
 | # | Item | Quantity | Probability % (0%) |
 | --- | --- | --- | --- |
