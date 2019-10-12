@@ -401,6 +401,40 @@
 | 3712 | [[P3 Quest: The Brilliant Darkness (Guild 8★)]] |
 | 3713 | [[P3 Quest: Rumble in the Great Desert (Guild 8★)]] |
 | ... | ... |
+
+## Basic Training
+| Quest IDs | Quest Title |
+| --- | --- |
+| 3739 | [[P3 Quest: Basic Training - Basics ]] | 
+| 3740 | [[P3 Quest: Basic Training - BBQ ]] |
+| 3741 | [[P3 Quest: Basic Training - Gathering ]] |
+| 3742 | [[P3 Quest: Basic Training - Mining ]] |
+| 3743 | [[P3 Quest: Basic Training - Combining ]] |
+| 3744 | [[P3 Quest: Basic Training - Fishing ]] |
+| 3745 | [[P3 Quest: Basic Training - Transport ]] |
+| 3746 | [[P3 Quest: Basic Training - Hunting 1 ]] |
+| 3747 | [[P3 Quest: Basic Training - Hunting 2 ]] |
+| 3748 | [[P3 Quest: Basic Training - Hunting 3 ]] | 
+
+## Weapon Usage
+| Quest IDs | Quest Title |
+| --- | --- |
+| 3749 | [[P3 Quest: Sword Mastery ]] |
+| 3750 | [[P3 Quest: Dual Blade Mastery ]] |
+| 3751 | [[P3 Quest: Great Sword Mastery ]] |
+| 3752 | [[P3 Quest: Long Sword Mastery ]] |
+| 3753 | [[P3 Quest: Hammer Mastery ]] |
+| 3754 | [[P3 Quest: Hunting Horn Mastery ]] |
+| 3755 | [[P3 Quest: Lance Mastery ]] |
+| 3756 | [[P3 Quest: Gunlance Mastery ]] |
+| 3757 | [[P3 Quest: Switch Axe Mastery ]] |
+| 3758 | [[P3 Quest: Light Bowgun Mastery ]] |
+| 3759 | [[P3 Quest: Heavy Bowgun Mastery ]] |
+| 3759 | [[P3 Quest: Bow Mastery ]] |
+
+## Quest String Tables
+| File ID | Description |
+| --- | --- |
 | ... | ... |
 | 4060-4074 | Quest related String Tables |
 | ... | ... |
