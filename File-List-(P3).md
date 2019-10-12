@@ -242,6 +242,30 @@
 | 3503 | [[P3 Quest: Collection of Giant Beasts (Guild 5★)]] |
 | 3504 | [[P3 Quest: The Festival of Fear (Guild 5★)]] |
 | ... | ... |
+| 3547 | [[P3 Quest: Harvest Tour: Misty Peaks (Guild 6★)]] |
+| 3548 | [[P3 Quest: Harvest Tour: Sandy Plains (Guild 6★)]] |
+| 3549 | [[P3 Quest: Harvest Tour: Flooded Forest (Guild 6★)]] |
+| 3550 | [[P3 Quest: Harvest Tour: Deserted Island (Guild 6★)]] |
+| 3551 | [[P3 Quest: Hunting x2 Arzuros is Hard (Guild 6★)]] |
+| 3552 | [[P3 Quest: Don't Rush a Date (Guild 6★)]] |
+| 3553 | [[P3 Quest: Jaggi Hunting Operations! (Guild 6★)]] |
+| 3554 | [[P3 Quest: Bnahabra Cleanup Operation (Guild 6★)]] |
+| 3555 | [[P3 Quest: Fight of Two Punishments! (Guild 6★)]] |
+| 3556 | [[P3 Quest: Sand Brute Barroth! (Guild 6★)]] |
+| 3557 | [[P3 Quest: Muddy Twins (Guild 6★)]] |
+| 3558 | [[P3 Quest: Big Boar Came to Race Hard! (Guild 6★)]] |
+| 3559 | [[P3 Quest: Fanged Beast in the Water (Guild 6★)]] |
+| 3560 | [[P3 Quest: Purple Mist in the Forest (Guild 6★)]] |
+| 3561 | [[P3 Quest: Gather! Purple Water in Forest (Guild 6★)]] |
+| 3562 | [[P3 Quest: Hunt the Beasts of the Forest (Guild 6★)]] |
+| 3563 | [[P3 Quest: Poisons Grass and the Water (Guild 6★)]] |
+| 3564 | [[P3 Quest: Leader of the Pack! (Guild 6★)]] |
+| 3565 | [[P3 Quest: Water Flow Island Storm! (Guild 6★)]] |
+| 3566 | [[P3 Quest: Watery Poison (Guild 6★)]] |
+| 3567 | [[P3 Quest: Slay the Ludroths! (Guild 6★)]] |
+| 3568 | [[P3 Quest: Qurupeco Bird Hunting! (Guild 6★)]] |
+| 3569 | [[P3 Quest: Concerto Board (Guild 6★)]] |
+| ... | ... |
 | ... | ... |
 | 4060-4074 | Quest related String Tables |
 | ... | ... |
