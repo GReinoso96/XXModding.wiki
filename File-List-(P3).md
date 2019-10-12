@@ -301,6 +301,46 @@
 | 3644 | [[P3 Quest: Hell Of A Snowball Fight (Guild 7★)]] |
 | 3645 | [[P3 Quest: Clobbering Time! (Guild 7★)]] |
 | ... | ... |
+| 3675 | [[P3 Quest: Pair of Thunderous Roars (Guild 8★)]] |
+| 3676 | [[P3 Quest: Mountain Beast, It Moves! (Guild 8★)]] |
+| 3677 | [[P3 Quest: Reinforcement Request (Guild 8★)]] |
+| 3678 | [[P3 Quest: Golden Lunar Wheel (Guild 8★)]] |
+| 3679 | [[P3 Quest: Silver Fire Wheel (Guild 8★)]] |
+| 3680 | [[P3 Quest: Late Evening Party (Guild 8★)]] |
+| 3681 | [[P3 Quest: Hunt the Horned Wyvern! (Guild 8★)]] |
+| 3682 | [[P3 Quest: Black Anger in the Night (Guild 8★)]] |
+| 3683 | [[P3 Quest: Age of Tyrants(Guild 8★)]] |
+| 3684 | [[P3 Quest: Desert Front - It Roars! (Guild 8★)]] |
+| 3685 | [[P3 Quest: Dusted Fang, Earthly Horn (Guild 8★)]] |
+| 3686 | [[P3 Quest: Mountain Twins In The Rain (Guild 8★)]] |
+| 3687 | [[P3 Quest: Twin Shadows In The Dark (Guild 8★)]] |
+| 3688 | [[P3 Quest: Flash Flood (Guild 8★)]] |
+| 3689 | [[P3 Quest: Meeting of Heaven and Earth! (Guild 8★)]] |
+| 3690 | [[P3 Quest: King of Phagocytosis (Guild 8★)]] |
+| 3691 | [[P3 Quest: No Entry Territory (Guild 8★)]] |
+| 3692 | [[P3 Quest: The Roaring Tundra Roars (Guild 8★)]] |
+| 3693 | [[P3 Quest: Deviljho Stronghold (Guild 8★)]] |
+| 3694 | [[P3 Quest: Ice Wedge (Guild 8★)]] |
+| 3695 | [[P3 Quest: A Hunter's Request (Guild 8★)]] |
+| 3696 | [[P3 Quest: A Beast Lives in a Sea of Fire! (Guild 8★)]] |
+| 3697 | [[P3 Quest: Blazing Fire Profusion! (Guild 8★)]] |
+| 3698 | [[P3 Quest: Roar of the Black Tiger (Guild 8★)]] |
+| 3699 | [[P3 Quest: Tropical Volcano (Guild 8★)]] |
+| 3700 | [[P3 Quest: A Storm is Called! (Guild 8★)]] |
+| 3701 | [[P3 Quest: Qurupeco in the Misty Peaks! (Guild 8★)]] |
+| 3702 | [[P3 Quest: In the Tensed Misty Peaks (Guild 8★)]] |
+| 3703 | [[P3 Quest: Thrown Into The Tundra (Guild 8★)]] |
+| 3704 | [[P3 Quest: Horrible March (Guild 8★)]] |
+| 3705 | [[P3 Quest: Continuous Forest Hunt (Guild 8★)]] |
+| 3706 | [[P3 Quest: Battle at Volcano (Guild 8★)]] |
+| 3707 | [[P3 Quest: Hunter's Battle Cry (Guild 8★)]] |
+| 3708 | [[P3 Quest: The Chosen One (Guild 8★)]] |
+| 3709 | [[P3 Quest: Surrounded by Enemies (Guild 8★)]] |
+| 3710 | [[P3 Quest: Sitting Hellfire (Guild 8★)]] |
+| 3711 | [[P3 Quest: God of Avalanche (Guild 8★)]] |
+| 3712 | [[P3 Quest: The Brilliant Darkness (Guild 8★)]] |
+| 3713 | [[P3 Quest: Rumble in the Great Desert (Guild 8★)]] |
+| ... | ... |
 | ... | ... |
 | 4060-4074 | Quest related String Tables |
 | ... | ... |
