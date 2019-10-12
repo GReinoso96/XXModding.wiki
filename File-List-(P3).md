@@ -444,6 +444,43 @@
 | 3808 | [[P3 Quest: Duramboros Training ]] |
 | ... | ... |
 
+## Hot Spring
+| Quest IDs | Quest Title |
+| --- | --- |
+| 3867 | [[P3 Quest: Hot Water Steamed Bullfango ]] |
+| 3868 | [[P3 Quest: Hot Spring Reinforcements! ]] |
+| 3869 | [[P3 Quest: In the Name of Hot Water ]] |
+| 3870 | [[P3 Quest: Hidden Permafrost ]] |
+| 3871 | [[P3 Quest: Steam and Clouds ]] |
+| 3872 | [[P3 Quest: Beneath the Burning Sand ]] |
+| 3873 | [[P3 Quest: Monsters in the Secret Spring ]] |
+| ... | ... |
+
+## Drink
+| Quest IDs | Quest Title |
+| --- | --- |
+| 3931 | [[P3 Quest: Heavy thunder, agile lightning! ]] |
+| 3932 | [[P3 Quest: Strongest and most dangerous? ]] |
+| 3933 | [[P3 Quest: Bird Wyverns in a Cage ]] |
+| 3934 | [[P3 Quest: Dragons on the sand, run! ]] |
+| 3935 | [[P3 Quest: Fishing Goldenfish ]] |
+| 3936 | [[P3 Quest: Out Picking Bamboo Shoots! ]] |
+| 3937 | [[P3 Quest: New Eggs? ]] |
+| 3938 | [[P3 Quest: Through the Poison Mist! ]] |
+| 3939 | [[P3 Quest: Terrible Poison, Frozen Snow ]] |
+| 3940 | [[P3 Quest: Dancing Fire and Lightning! ]] |
+| 3941 | [[P3 Quest: Not Your Average Monsters ]] |
+| 3942 | [[P3 Quest: Formidable Females ]] |
+| 3943 | [[P3 Quest: That Water, It's Poisonous ]] |
+| 3944 | [[P3 Quest: The Courtyard of Boars ]] |
+| 3945 | [[P3 Quest: Extra Snow and Ice ]] |
+| 3946 | [[P3 Quest: Arzuros Challenge! ]] |
+| 3947 | [[P3 Quest: Hunting in the Mud ]] |
+| 3948 | [[P3 Quest: Boar and a White Rabbit ]] |
+| 3949 | [[P3 Quest: Torrent of Murderous Black ]] |
+| 3950 | [[P3 Quest: Continuous Agnaktor Attack! ]] |
+| ... | ... |
+
 ## Quest String Tables
 | File ID | Description |
 | --- | --- |
