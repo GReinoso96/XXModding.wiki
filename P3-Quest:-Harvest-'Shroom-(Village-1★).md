@@ -6,6 +6,8 @@
 </tr>
 
 <tr>
+
+<!-- 1st Cell (Data)-->
   <td>
 
 | Data | Description |
@@ -16,11 +18,13 @@
 | Japanese Name | --- |
 | Quest Description | Long-haired Girl<br /> --- <br />I'm mad! I hate this<br />mushroom diet, I hate it!<br />Please hunter, could you fetch<br />me 10 Unique Mushrooms from<br />the Misty Peaks? |
 | Objective | Deliver 10 Unique Mushrooms |
-| Fee<br />Reward<br />Points | 0z<br />300z<br />40 |
+| Fee<br />Reward<br/>Points | 0z<br />300z<br />40 |
 | AI Difficulty | Base (Bosses)<br />Base (Minions) |
 | Level | 1★ |
 
   </td>
+
+<!-- 2nd Cell (Items)-->
   <td>
 
 | Supply Items | Amount |
