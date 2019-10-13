@@ -59,7 +59,7 @@
 # MHP3rd Quests
 
 ## Village 1★
-| Quest IDs | Quest Title (Locale #★) |
+| File IDs | Quest Title (Locale #★) |
 | --- | --- |
 | 2843 | [[P3 Quest: Harvest 'Shroom (Village 1★)]] |
 | 2844 | [[P3 Quest: Prescription Pick-Up (Village 1★)]] |
@@ -69,7 +69,7 @@
 | ... | ... |
 
 ## Village 2★
-| Quest IDs | Quest Title (Locale #★) |
+| File IDs | Quest Title (Locale #★) |
 | --- | --- |
 | 2907 | [[P3 Quest: Harvest Tour: Misty Peaks (Village 2★)]] |
 | 2908 | [[P3 Quest: Harvest Tour: Sandy Plains (Village 2★)]] |
@@ -92,7 +92,7 @@
 | ... | ... |
 
 ## Village 3★
-| Quest IDs | Quest Title (Locale #★) |
+| File IDs | Quest Title (Locale #★) |
 | --- | --- |
 | 2971 | [[P3 Quest: Harvest Tour: Deserted Island (Village 3★)]] |
 | 2972 | [[P3 Quest: Harvest Tour: Tundra (Village 3★)]] |
@@ -116,7 +116,7 @@
 | ... | ... |
 
 ## Village 4★
-| Quest IDs | Quest Title (Locale #★) |
+| File IDs | Quest Title (Locale #★) |
 | --- | --- |
 | 3035 | [[P3 Quest: Harvest Tour: Volcano (Village 4★)]] |
 | 3036 | [[P3 Quest: Dancing at Misty Peaks!?! (Village 4★)]] |
@@ -138,7 +138,7 @@
 | ... | ... |
 
 ## Village 5★
-| Quest IDs | Quest Title (Locale #★) |
+| File IDs | Quest Title (Locale #★) |
 | --- | --- |
 | 3099 | [[P3 Quest: Howl at the Moon (Village 5★)]] |
 | 3100 | [[P3 Quest: Hungry Eyes (Village 5★)]] |
@@ -160,7 +160,7 @@
 | ... | ... |
 
 ## Village 6★
-| Quest IDs | Quest Title (Locale #★) |
+| File IDs | Quest Title (Locale #★) |
 | --- | --- |
 | 3163 | [[P3 Quest: Hammer Time (Village 6★)]] |
 | 3164 | [[P3 Quest: Horned Wyvern Hunt (Village 6★)]] |
@@ -181,7 +181,7 @@
 | ... | ... |
 
 ## Guild 1★
-| Quest IDs | Quest Title (Locale #★) |
+| File IDs | Quest Title (Locale #★) |
 | --- | --- |
 | 3227 | [[P3 Quest: Arzuros Erosion (Guild 1★)]] |
 | 3228 | [[P3 Quest: Hard, Rush, Charge Bullfango! (Guild 1★)]] |
@@ -195,7 +195,7 @@
 | ... | ... |
 
 ## Guild 2★
-| Quest IDs | Quest Title (Locale #★) |
+| File IDs | Quest Title (Locale #★) |
 | --- | --- |
 | 3291 | [[P3 Quest: Violent Carnival (Guild 2★)]] |
 | 3292 | [[P3 Quest: Jaggia Extermination! (Guild 2★)]] |
@@ -212,7 +212,7 @@
 | ... | ... |
 
 ## Guild 3★
-| Quest IDs | Quest Title (Locale #★) |
+| File IDs | Quest Title (Locale #★) |
 | --- | --- |
 | 3355 | [[P3 Quest: Harvest Tour: Misty Peaks (Guild 3★)]] |
 | 3356 | [[P3 Quest: Harvest Tour: Sandy Plains (Guild 3★)]] |
@@ -236,7 +236,7 @@
 | ... | ... |
 
 ## Guild 4★
-| Quest IDs | Quest Title (Locale #★) |
+| File IDs | Quest Title (Locale #★) |
 | --- | --- |
 | 3419 | [[P3 Quest: Harvest Tour: Deserted Island (Guild 4★)]] |
 | 3420 | [[P3 Quest: Harvest Tour: Tundra (Guild 4★)]] |
@@ -265,7 +265,7 @@
 | ... | ... |
 
 ## Guild 5★
-| Quest IDs | Quest Title (Locale #★) |
+| File IDs | Quest Title (Locale #★) |
 | --- | --- |
 | 3483 | [[P3 Quest: Hunt Before the Hunt! (Guild 5★)]] |
 | 3484 | [[P3 Quest: Behind the Scenes of a Moon (Guild 5★)]] |
@@ -292,7 +292,7 @@
 | ... | ... |
 
 ## Guild 6★
-| Quest IDs | Quest Title (Locale #★) |
+| File IDs | Quest Title (Locale #★) |
 | --- | --- |
 | 3547 | [[P3 Quest: Harvest Tour: Misty Peaks (Guild 6★)]] |
 | 3548 | [[P3 Quest: Harvest Tour: Sandy Plains (Guild 6★)]] |
@@ -320,7 +320,7 @@
 | ... | ... |
 
 ## Guild 7★
-| Quest IDs | Quest Title (Locale #★) |
+| File IDs | Quest Title (Locale #★) |
 | --- | --- |
 | 3611 | [[P3 Quest: Harvest Tour: Tundra (Guild 7★)]] |
 | 3612 | [[P3 Quest: Harvest Tour: Volcano (Guild 7★)]] |
@@ -359,7 +359,7 @@
 | ... | ... |
 
 ## Guild 8★
-| Quest IDs | Quest Title (Locale #★) |
+| File IDs | Quest Title (Locale #★) |
 | --- | --- |
 | 3675 | [[P3 Quest: Pair of Thunderous Roars (Guild 8★)]] |
 | 3676 | [[P3 Quest: Mountain Beast, It Moves! (Guild 8★)]] |
@@ -403,7 +403,7 @@
 | ... | ... |
 
 ## Basic Training
-| Quest IDs | Quest Title |
+| File IDs | Quest Title |
 | --- | --- |
 | 3739 | [[P3 Quest: Basic Training - Basics ]] | 
 | 3740 | [[P3 Quest: Basic Training - BBQ ]] |
@@ -417,7 +417,7 @@
 | 3748 | [[P3 Quest: Basic Training - Hunting 3 ]] | 
 
 ## Weapon Usage
-| Quest IDs | Quest Title |
+| File IDs | Quest Title |
 | --- | --- |
 | 3749 | [[P3 Quest: Sword Mastery ]] |
 | 3750 | [[P3 Quest: Dual Blade Mastery ]] |
@@ -434,7 +434,7 @@
 | ... | ... |
 
 ## Group Training
-| Quest IDs | Quest Title |
+| File IDs | Quest Title |
 | --- | --- |
 | 3803 | [[P3 Quest: Arzuros Training ]] |
 | 3804 | [[P3 Quest: Lagombi Training ]] |
@@ -445,7 +445,7 @@
 | ... | ... |
 
 ## Hot Spring
-| Quest IDs | Quest Title |
+| File IDs | Quest Title |
 | --- | --- |
 | 3867 | [[P3 Quest: Hot Water Steamed Bullfango ]] |
 | 3868 | [[P3 Quest: Hot Spring Reinforcements! ]] |
@@ -457,7 +457,7 @@
 | ... | ... |
 
 ## Drink
-| Quest IDs | Quest Title |
+| File IDs | Quest Title |
 | --- | --- |
 | 3931 | [[P3 Quest: Heavy thunder, agile lightning! ]] |
 | 3932 | [[P3 Quest: Strongest and most dangerous? ]] |
@@ -490,7 +490,7 @@
 | ... | ... |
 
 # Misc (Work in progress)
-|File ID | Description |
+| File ID | Description |
 | --- | --- |
 | 4075-4085 | UI/GUI |
 | ... | ... |
