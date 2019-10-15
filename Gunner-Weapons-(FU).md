@@ -15,14 +15,14 @@ struct WeaponDataGun_MHFU {
 	byte elementDamage; //Bows
 	byte reload;
 	byte unk2[4];
-	bit ammoUsable1;
-	bit ammoUsable2;
-	bit ammoUsable3;
-	bit ammoUsable4;
-	bit ammoUsable5;
-	bit ammoUsable6;
-	bit ammoUsable7;
-	bit ammoUsable8;
+	bit[4] ammoUsable1;
+	bit[4] ammoUsable2;
+	bit[4] ammoUsable3;
+	bit[4] ammoUsable4;
+	bit[4] ammoUsable5;
+	bit[4] ammoUsable6;
+	bit[4] ammoUsable7;
+	bit[4] ammoUsable8;
 }
 ```
 
@@ -44,27 +44,18 @@ struct WeaponDataGun_MHFU {
 * Ammo Usable1: Bowgun and Bow ammo availability, check tables below, Bows only use the first 2.
 
 # Coatings
+Set a bit to 1 to enable coating
 
-| . | Bit 1 | Bit 2 |
-| - | ----- | ----- |
-| 0 | [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Empty.png]] | [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Empty.png]] |
-| 1 | [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Sleep.png]] | [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Empty.png]] |
-| 2 | [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Close Range.png]] | [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Power.png]] |
-| 3 | [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Close Range.png]] [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Sleep.png]] | [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Power.png]] |
-| 4 | [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Paint.png]] | [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Poison.png]] |
-| 5 | [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Paint.png]] [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Sleep.png]] | [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Poison.png]] |
-| 6 | [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Paint.png]] [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Close Range.png]] | [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Poison.png]] [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Power.png]] |
-| 7 | [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Paint.png]] [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Close Range.png]] [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Sleep.png]] | [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Poison.png]] [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Power.png]] |
-| 8 | [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Empty.png]] | [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Paralysis.png]] |
-| 9 | [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Sleep.png]] | [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Paralysis.png]] |
-| A | [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Close Range.png]] | [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Paralysis.png]] [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Power.png]] |
-| B | [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Close Range.png]] [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Sleep.png]] | [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Paralysis.png]] [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Power.png]] |
-| C | [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Paint.png]] | [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Paralysis.png]] [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Poison.png]] |
-| D | [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Paint.png]] [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Sleep.png]] | [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Paralysis.png]] [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Poison.png]] |
-| E | [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Paint.png]] [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Close Range.png]] | [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Paralysis.png]] [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Poison.png]] [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Power.png]] |
-| F | [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Paint.png]] [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Close Range.png]] [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Sleep.png]] | [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Paralysis.png]] [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Poison.png]] [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Power.png]] |
-
-* It appears there's a dummy coating.
+| Bit | Coating |
+| ----- | ----- |
+| 1 | [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Sleep.png]] |
+| 2 | [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Close Range.png]] |
+| 3 | [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Paint.png]] |
+| 4 | Unknown |
+| 5 | Unknown |
+| 6 | [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Power.png]] |
+| 7 | [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Poison.png]] |
+| 8 | [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Paralysis.png]] |
 
 # Bowgun Ammo
 
