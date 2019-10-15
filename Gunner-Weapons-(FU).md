@@ -9,20 +9,16 @@ struct WeaponDataGun_MHFU {
 	byte recoil;
 	byte slots;
 	byte affinity;
-	byte sortOrder;
+	int16 sortOrder;
 	byte ammoConfig; //Charge Attack
 	byte elementType; //Bows
 	byte elementDamage; //Bows
 	byte reload;
 	byte unk2[4];
-	bit[4] ammoUsable1;
-	bit[4] ammoUsable2;
-	bit[4] ammoUsable3;
-	bit[4] ammoUsable4;
-	bit[4] ammoUsable5;
-	bit[4] ammoUsable6;
-	bit[4] ammoUsable7;
-	bit[4] ammoUsable8;
+	byte ammoUsable1;
+	byte ammoUsable2;
+	byte ammoUsable3;
+	byte ammoUsable4;
 }
 ```
 
@@ -32,64 +28,16 @@ struct WeaponDataGun_MHFU {
 * Price: Double what the smithy says when crafting.
 * Damage: Damage, value in-game is multiplied by 1.2.
 * Defense: Defense boost from the weapon.
-* Recoil: Recoil, check table below, Bowgun only.
+* Recoil: Recoil (Bowgun), check table below, amount of Charged Shot tiers (Bow).
 * Slots: Number of slots.
-* Affinity: Affinity
+* Affinity: Affinity.
 * Sort Order: Lower numbers come first when auto-sorting.
 * Ammo Config: Changes number of shots for each ammo (Bowgun) and type of charged shot (Bow).
 * Element Type: Elemental damage type, Bow only.
 * Element Damage: Actual elemental damage, value in-game is multiplied by 10, Bow only.
 * Reload: Reload speed, check table below, Bowgun only.
 * Unk2: Unknown
-* Ammo Usable1: Bowgun and Bow ammo availability, check tables below, Bows only use the first 2.
-
-# Coatings
-Set a bit to 1 to enable coating
-
-| Bit | Coating |
-| ----- | ----- |
-| 1 | [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Sleep.png]] |
-| 2 | [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Close Range.png]] |
-| 3 | [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Paint.png]] |
-| 4 | Unknown |
-| 5 | Unknown |
-| 6 | [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Power.png]] |
-| 7 | [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Poison.png]] |
-| 8 | [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Paralysis.png]] |
-
-# Bowgun Ammo
-
-| . | Bit 1 | Bit 2 | Bit  3 | Bit 4 | Bit 5 | Bit 6 | Bit 7 | Bit 8 |
-| - | ---------- | ------ | ------ | ------ | ------ | ------ | ------ | ------ |
-| 0 | Nothing | Nothing | Nothing | Nothing | Nothing | Nothing | Nothing | Nothing |
-| 1 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Pierce.png]] 2 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Normal.png]] 1 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Clust.png]] 1 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Pellet.png]] 3 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Recovery.png]] 1 |[[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Water.png]]| [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Tranq.png]] | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Paralysis.png]] 1 |
-| 2 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Pierce.png]] 3 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Normal.png]] 2 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Clust.png]] 2 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Crag.png]] 1 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Recovery.png]] 2 |[[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Thunder.png]]| [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Paint.png]] | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Paralysis.png]] 2 |
-| 3 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Pierce.png]] 23 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Normal.png]] 12 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Clust.png]] 12 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Pellet.png]] 3 [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Crag.png]] 1 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Recovery.png]] All |[[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Water.png]][[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Thunder.png]] | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Tranq.png]] [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Paint.png]] | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Paralysis.png]] All |
-| 4 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Pellet.png]] 1 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Normal.png]] 3 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Clust.png]] 3 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Crag.png]] 2 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Poison.png]] 1 |[[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Ice.png]]| [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Demon.png]] | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Sleep.png]] 1 |
-| 5 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Pellet.png]] 1 [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Pierce.png]] 2 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Normal.png]] 13 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Clust.png]] 13 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Crag.png]] 2 [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Pellet.png]] 3 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Poison.png]] 1 [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Recovery.png]] 1 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Ice.png]][[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Water.png]]| [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Demon.png]] [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Tranq.png]] | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Sleep.png]] 1 [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Paralysis.png]] 1 |
-| 6 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Pellet.png]] 1 [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Pierce.png]] 3 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Normal.png]] 23 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Clust.png]] 23 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Crag.png]] 12 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Poison.png]] 1 [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Recovery.png]] 2 |[[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Ice.png]][[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Thunder.png]] | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Demon.png]] [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Paint.png]] | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Sleep.png]] 1 [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Paralysis.png]] 2 |
-| 7 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Pellet.png]] 1 [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Pierce.png]] 23 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Normal.png]] All | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Clust.png]] All | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Crag.png]] 12 [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Pellet.png]] 3  | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Poison.png]] 1 [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Recovery.png]] All | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Ice.png]][[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Water.png]][[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Thunder.png]] | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Demon.png]] [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Paint.png]] [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Tranq.png]] | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Sleep.png]] 1 [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Paralysis.png]] All |
-| 8 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Pellet.png]] 2 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Pierce.png]] 1 |[[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Fire.png]]| [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Crag.png]] 3 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Poison.png]] 2 |[[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Dragon.png]]| [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Armor.png]] | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Sleep.png]] 2 |
-| 9 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Pellet.png]] 2 [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Pierce.png]] 2 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Pierce.png]] 1 [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Normal.png]] 1 |[[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Fire.png]][[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Clust.png]] 1 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Crag.png]] 3 [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Pellet.png]] 3 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Poison.png]] 2 [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Recovery.png]] 1 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Dragon.png]][[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Water.png]]| [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Armor.png]] [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Tranq.png]] | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Sleep.png]] 2 [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Paralysis.png]] 1 |
-| A | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Pellet.png]] 2 [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Pierce.png]] 3 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Pierce.png]] 1 [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Normal.png]] 2 |[[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Fire.png]][[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Clust.png]] 2 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Crag.png]] 13 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Poison.png]] 2 [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Recovery.png]] 2 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Dragon.png]][[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Thunder.png]]| [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Armor.png]] [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Paint.png]] | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Sleep.png]] 2 [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Paralysis.png]] 2 |
-| B | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Pellet.png]] 2 [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Pierce.png]] 23 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Pierce.png]] 1 [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Normal.png]] 12 |[[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Fire.png]][[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Clust.png]] 12 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Crag.png]] 13 [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Pellet.png]] 3 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Poison.png]] 2 [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Recovery.png]] All | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Dragon.png]][[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Water.png]][[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Thunder.png]] | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Armor.png]] [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Paint.png]] [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Tranq.png]] | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Sleep.png]] 2 [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Paralysis.png]] All |
-| C | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Pellet.png]] 12 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Pierce.png]] 1 [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Normal.png]] 3 |[[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Fire.png]][[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Clust.png]] 3 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Crag.png]] 23 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Poison.png]] All | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Dragon.png]][[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Ice.png]]| [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Armor.png]] [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Demon.png]] | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Sleep.png]] All |
-| D | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Pellet.png]] 12 [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Pierce.png]] 2 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Pierce.png]] 1 [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Normal.png]] 13 |[[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Fire.png]][[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Clust.png]] 1 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Crag.png]] 23 [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Pellet.png]] 3 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Poison.png]] All [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Recovery.png]] 1 |[[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Dragon.png]][[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Ice.png]][[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Water.png]]| [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Armor.png]] [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Demon.png]] [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Tranq.png]] | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Sleep.png]] All [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Paralysis.png]] 1 |
-| E | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Pellet.png]] 12 [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Pierce.png]] 3 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Pierce.png]] 1 [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Normal.png]] 23 |[[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Fire.png]][[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Clust.png]] 2 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Crag.png]] All | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Poison.png]] All [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Recovery.png]] 2 |[[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Dragon.png]][[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Ice.png]][[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Thunder.png]]| [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Armor.png]] [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Demon.png]] [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Paint.png]] | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Sleep.png]] All [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Paralysis.png]] 2 |
-| F | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Pellet.png]] 12 [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Pierce.png]] 23 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Pierce.png]] 1 [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Normal.png]] All |[[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Fire.png]][[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Clust.png]] All | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Crag.png]] All [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Pellet.png]] 3 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Poison.png]] All [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Recovery.png]] All | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Dragon.png]][[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Ice.png]][[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Thunder.png]][[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Water.png]]| [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Armor.png]] [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Demon.png]] [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Paint.png]] [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Tranq.png]] | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Sleep.png]] All [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Paralysis.png]] All |
-
-| Icon | Description | Icon | Description |
-| ---- | ----------- | ---- | ----------- |
-| [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Normal.png]] | Normal | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Recovery.png]] | Recovery |
-| [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Pierce.png]] | Pierce | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Poison.png]] | Poison |
-| [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Pellet.png]] | Pellet | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Paralysis.png]] | Paralysis |
-| [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Crag.png]] | Crag | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Sleep.png]] | Sleep |
-| [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Clust.png]] | Clust | | |
-| [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Fire.png]] | Flame | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Tranq.png]] | Tranq|
-| [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Water.png]] | Water | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Paint.png]] | Paint |
-| [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Thunder.png]] | Thunder | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Demon.png]] | Demon |
-| [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Ice.png]] | Freeze | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Armor.png]] | Armor |
-| [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Dragon.png]] | Dragon | | |
+* Ammo Usable: Bowgun and Bow ammo availability, check tables below, Bows only use the first.
 
 # Bowgun Stats
 
@@ -103,3 +51,72 @@ Set a bit to 1 to enable coating
 | 05 | Very Weak | Super Fast |
 | 06 | Weakest | Fastest |
 
+# Coatings
+**Note: All Bit listings are right-to-left(i.e. to enable Power, Para, C:Range and Paint: Hex 6A/Binary 01101010)**
+
+| Bit | Coating |
+| ----- | ----- |
+| 1 | - |
+| 2 | [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Power.png]] Power |
+| 3 | [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Poison.png]] Poison |
+| 4 | [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Paralysis.png]] Paralysis |
+| 5 | [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Sleep.png]] Sleep |
+| 6 | [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Close Range.png]] Close Range |
+| 7 | [[https://github.com/YukiHaze/XXModding/blob/master/Coating-Paint.png]] Paint |
+| 8 | - |
+
+# Bowgun Ammo
+
+**Note: All Bit listings are right-to-left(i.e. to enable Normal S 3 and Pellet S 1&2: Hex C4/Binary 11000100)**
+
+## Byte 1
+
+| Bit | Ammo |
+| - | --- |
+| 1 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Normal.png]] Normal S Lv1 |
+| 2 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Normal.png]] Normal S Lv2 |
+| 3 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Normal.png]] Normal S Lv3 |
+| 4 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Pierce.png]] Pierce S Lv1 |
+| 5 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Pierce.png]] Pierce S Lv2 |
+| 6 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Pierce.png]] Pierce S Lv3 |
+| 7 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Pellet.png]] Pellet S Lv1 |
+| 8 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Pellet.png]] Pellet S Lv2 |
+
+## Byte 2
+
+| Bit | Ammo |
+| - | --- |
+| 1 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Pellet.png]] Pellet S Lv3 |
+| 2 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Crag.png]] Crag S Lv1 |
+| 3 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Crag.png]] Crag S Lv2 |
+| 4 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Crag.png]] Crag S Lv3 |
+| 5 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Clust.png]] Clust S Lv1 |
+| 6 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Clust.png]] Clust S Lv2 |
+| 7 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Clust.png]] Clust S Lv3 |
+| 8 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Fire.png]] Flame S |
+
+## Byte 3
+
+| Bit | Ammo |
+| - | --- |
+| 1 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Water.png]] Water S |
+| 2 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Thunder.png]] Thunder S |
+| 3 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Ice.png]] Freeze S |
+| 4 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Dragon.png]] Dragon S |
+| 5 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Recovery.png]] Recovery S Lv1 |
+| 6 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Recovery.png]] Recovery S Lv2 |
+| 7 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Poison.png]] Poison S Lv1 |
+| 8 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Poison.png]] Poison S Lv2 |
+
+## Byte 3
+
+| Bit | Ammo |
+| - | --- |
+| 1 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Paralysis.png]] Para S Lv1 |
+| 2 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Paralysis.png]] Para S Lv2 |
+| 3 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Sleep.png]] Sleep S Lv1 |
+| 4 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Sleep.png]] Sleep S Lv2 |
+| 5 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Tranq.png]] Tranq S |
+| 6 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Paint.png]] Paint S |
+| 7 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Demon.png]] Demon S |
+| 8 | [[https://github.com/YukiHaze/XXModding/blob/master/Ammo-Armor.png]] Armor S |
