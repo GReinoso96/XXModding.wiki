@@ -52,6 +52,7 @@
 [[Armors (F1)]]<br/>
 [[BM Weapons (F1)]]<br/>
 [[Gunner Weapons (F1)]]<br/>
+[[File List (F1)]]<br/>
 
 </details>
 
