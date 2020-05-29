@@ -1,3 +1,67 @@
+# Images
+
+| File ID | Description |
+| --- | --- |
+| 0002 | Game Icon |
+| 0003 | Game Background |
+| ... | ... |
+| 0014 | White Square |
+| 0015 | Small Debug Font |
+| 0016 | Unused or MH2-connect GUI |
+| 0017 | Main GUIs (English) |
+| 0018 | Loading and HUD GUI (English) |
+| 0019 | Game Show ver. Demo Graphics |
+| 0020 | Training GUI |
+| 0021 | Gallery Graphics (English) |
+| 0022 | Main GUIs (English) |
+| 0023 | Main GUIs (French) |
+| 0024 | Main GUIs (German) |
+| 0025 | Main GUIs (Italian) |
+| 0026 | Main GUIs (Spanish) |
+| 0027 | Loading and HUD GUI (French) |
+| 0028 | Loading and HUD GUI (German) |
+| 0029 | Loading and HUD GUI (Italian) |
+| 0030 | Loading and HUD GUI (Spanish) |
+| 0031 | Gallery Graphics (French) |
+| 0032 | Gallery Graphics (German) |
+| 0033 | Gallery Graphics (Italian) |
+| 0034 | Gallery Graphics (Spanish) |
+| 0038 | Language Selector GUI |
+| ... | Character Models |
+| 0083 | Female Base Body |
+| ... | Weapon Models |
+| 3554 | Axe GS |
+| ... | In-Hunt GUI Graphics |
+| 4959 | Item and Monster Icons |
+| 4960 | Fortress Map |
+| 4961 | Forest and Hills Map (Complete) |
+| 4962 | Forest and Hills Map (Camp, 1, 2, 3) |
+| 4963 | Same as above adding Area 6 |
+| 4964 | Same as above adding Areas 7, 8 and 9 |
+| 4965 | Same as above adding Areas 10, 11 and 12 |
+| 4966 | Forest and Hills map (Complete) |
+| 4967 | Desert Map |
+| 4968 | Swamp Map |
+| 4969 | Volcano Map |
+| 4970 | Jungle Map |
+| 4971 | Castle Schrade Map |
+| 4972 | Battlegrounds Map |
+| 4973 | Arena Map |
+| 4974 | Small Arena Map |
+| ... | NPC Models |
+| 4977 | Guild Hall NPCs? |
+| ... | Stage Textures |
+| 5170 | Jungle Textures |
+| ... | Special Effects |
+| 5495 | Special Effects |
+| 5497 | Special Effects |
+| ... | Monster Models |
+| 5521 | Rathian |
+| 5524 | Fatalis |
+| 5527 | Kelbi |
+| 5530 | Mosswine |
+| ... | ... |
+
 # Guild Quests
 
 | File ID | Description |
