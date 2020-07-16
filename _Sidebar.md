@@ -57,14 +57,26 @@
 </details>
 
 <details>
-<summary>PS2</summary>
-
-### PS2
+<summary>1st Gen</summary>
+### General
 
 [[AFS Containers]]<br/>
+[[Texture Formats (PS2)]]<br/>
+
+### MH1
+
 [[Armors (MH1)]]<br/>
 [[BM Weapons (MH1)]]<br/>
 [[Gunner Weapons (MH1)]]<br/>
+
+### MHG
+
+[[Armors (MHG)]]<br/>
+[[BM Weapons (MHG)]]<br/>
+[[Gunner Weapons (MHG)]]<br/>
+[[Items (MHG)]]<br/>
+
+### MH2
 [[Armors (MH2)]]<br/>
 [[BM Weapons (MH2)]]<br/>
 [[Gunner Weapons (MH2)]]<br/>
