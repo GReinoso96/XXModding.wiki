@@ -45,14 +45,10 @@
 [[BM Weapons (FU)]]<br/>
 [[Gunner Weapons (FU)]]<br/>
 
-## MHF1
-
-[[EBoot.bin (F1)]]<br/>
-[[Items (F1)]]<br/>
-[[Armors (F1)]]<br/>
-[[BM Weapons (F1)]]<br/>
-[[Gunner Weapons (F1)]]<br/>
-[[File List (F1)]]<br/>
+### MH2
+[[Armors (MH2)]]<br/>
+[[BM Weapons (MH2)]]<br/>
+[[Gunner Weapons (MH2)]]<br/>
 
 </details>
 
@@ -75,10 +71,16 @@
 [[BM Weapons (MHG)]]<br/>
 [[Gunner Weapons (MHG)]]<br/>
 [[Items (MHG)]]<br/>
+[[Quest Format (MHG)]]<br/>
 
-### MH2
-[[Armors (MH2)]]<br/>
-[[BM Weapons (MH2)]]<br/>
-[[Gunner Weapons (MH2)]]<br/>
+## MHF1
+
+[[EBoot.bin (F1)]]<br/>
+[[Items (F1)]]<br/>
+[[Quest Format (F1)]]<br/>
+[[Armors (F1)]]<br/>
+[[BM Weapons (F1)]]<br/>
+[[Gunner Weapons (F1)]]<br/>
+[[File List (F1)]]<br/>
 
 </details>
