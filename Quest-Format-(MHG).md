@@ -43,6 +43,7 @@
 ### Pointers to Addresses
 
 | Byte | Description |
+| --- | --- |
 | 0x00 | Unknown, always 0x0080? |
 | 0x02 | Unknown, always 0 |
 | 0x04 | Address to Main Reward Table |
