@@ -4,7 +4,7 @@ struct ItemData_MHFU {
 	byte unk1;
 	byte icon;
 	byte color;
-	byte unk1[5];
+	byte unk2[5];
 	int32 priceBuy;
 	int32 priceSell;
 	byte unk2[4];
