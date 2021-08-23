@@ -2,7 +2,7 @@ Items are defined in:
 
 `table/itemData.itm`
 
-Actual `table\itemData.itm` file is located insider resident.arc inside `NativeNX\loc\arc` for MHGU, and `NativeNX\arc` for MHXX Switch ver.
+Actual `table\itemData.itm` file is located inside resident.arc inside `NativeNX\loc\arc` for MHGU, and `NativeNX\arc` for MHXX Switch ver.
 # Header
 
 The header is 8 bytes long, the first 4 bytes are always:
