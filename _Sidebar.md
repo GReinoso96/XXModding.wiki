@@ -54,6 +54,7 @@
 
 <details>
 <summary>1st Gen</summary>
+
 ### General
 
 [[AFS Containers]]<br/>
