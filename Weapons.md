@@ -20,3 +20,5 @@
 
 
 Thanks to Jeck95 for helping document those.
+
+# Weapon Stats
