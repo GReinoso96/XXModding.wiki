@@ -40,15 +40,31 @@ The file is weapon00BaseData, and it has 33 bytes per entry after the 8 bytes he
 |Offset|Length|Description|
 |---|---|---|
 |+0|int32|ID\counter|
-|+4|int16|Model or sound|
-|+6|int16|Model or sound|
+|+4|int16|Model|
+|+6|int16|Sound?|
 |+8|byte|unknown|
-|+9|byte|unknown|
-|+10|byte|unknown|
-|+11|byte|unknown|
+|+9|byte|Number of LR\HR levels?|
+|+10|byte|Number of G rank levels?|
+|+11|byte|Rarity (starts from 00=rare1 and ends with 0A=rareX/deviant rarity)|
 |+12|int32|Cost|
 |+16|byte|unknown|
-|+17|byte|element/status 00=none
+|+17|byte|element/status|
+|+18|byte|unknown|
+|+19|int16|unknown|
+|+21|byte|Deviant weapon flag|
+|+22|byte|Seregios weapon flag|
+|+23|byte|level required to upgrade to different weapon 1|
+|+24|byte|different weapon 1's ID|
+|+25|byte|level required to upgrade to different weapon 2|
+|+26|byte|different weapon 2's ID|
+|+27|byte|level required to upgrade to different weapon 3|
+|+28|byte|different weapon 3's ID|
+|+29|byte|level required to upgrade to different weapon 4|
+|+30|byte|different weapon 4's ID|
+|+31|byte|level required to upgrade to different weapon 5|
+|+32|byte|different weapon 5's ID|
+
+00=none
 01=fire
 02=water
 03=thunder
@@ -57,12 +73,5 @@ The file is weapon00BaseData, and it has 33 bytes per entry after the 8 bytes he
 06=poison
 07=paralysis
 08=sleep
-09=blast|
-|+18|byte|unknown|
-|+19|byte|unknown|
-|+20|byte|unknown|
-|+21|byte|Deviant weapon flag|
-|+22|byte|Seregios weapon flag|
-
-
+09=blast
 
