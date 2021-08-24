@@ -1,9 +1,12 @@
 [[Home]]<br/>
-### MHXX
+### MHXX and MHGU
 [[Weapons]]<br/>
 [[Armors]]<br/>
 [[Item Editing]]<br/>
 [[Item Combinations]]<br/>
+
+### GU and XX Tutorials
+[[Porting Equipment|Monster-Hunter-Generations-Ultimate-Weapon-Transmog-and-MHXX-exclusive-content-porting-tutorial]]
 
 <details>
 <summary>3rd Gen</summary>
@@ -74,7 +77,7 @@
 [[Items (MHG)]]<br/>
 [[Quest Format (MHG)]]<br/>
 
-## MHF1
+### MHF1
 
 [[EBoot.bin (F1)]]<br/>
 [[Items (F1)]]<br/>
