@@ -12,7 +12,7 @@ struct apxFormat {
         int16 paletteIndex; //? always 1
 	byte unknown2[8]; //Always zero
 	byte[] pixelData; //8bpp: 1 byte per pixel, 4bpp: 1 byte per 2 pixels
-	byte[] paletteData; //RGBA, 8bpp: 1024 bytes, 4bpp: 64 bytes
+	byte[] paletteData; //RGBA 32-bit color: 8 bits per channel, 16-bit color: 4 bits per channel
 }
 
 Containers
