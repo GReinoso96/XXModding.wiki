@@ -71,6 +71,7 @@
 
 ### MHG
 
+[[sub_main.bin (MHG)]]<br/>
 [[Armors (MHG)]]<br/>
 [[BM Weapons (MHG)]]<br/>
 [[Gunner Weapons (MHG)]]<br/>
