@@ -20,6 +20,7 @@
 
 ### MH3
 
+[[String File Format (MH3)]]<br/>
 [[com_data.rso (MH3)]]<br/>
 [[Items (MH3)]]<br/>
 [[Armors (MH3)]]<br/>
