@@ -2,8 +2,14 @@
 
 | File ID | Description |
 | --- | --- |
-| 0002 | Game Icon |
-| 0003 | Game Background |
+| 0000 | Unknown |
+| 0001 | Game Icon |
+| 0002 | Game Background |
+| 0003 | English Strings |
+| 0004 | French Strings |
+| 0005 | German Strings |
+| 0006 | Italian Strings |
+| 0007 | Spanish Strings |
 | ... | ... |
 | 0014 | White Square |
 | 0015 | Small Debug Font |
