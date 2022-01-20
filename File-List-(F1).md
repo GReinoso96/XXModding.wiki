@@ -1,6 +1,6 @@
 # Images
 
-Go to [https://docs.google.com/spreadsheets/d/1UDhgmjg2ChJlrGET1iKVlNaaN_EJ0pVc-m6tqZmY5IM/edit?usp=sharing] for a detailed file list matching MHPACK.
+Go to [this google sheet](https://docs.google.com/spreadsheets/d/1UDhgmjg2ChJlrGET1iKVlNaaN_EJ0pVc-m6tqZmY5IM/edit?usp=sharing) for a detailed file list matching MHPACK.
 
 # Guild Quests
 
