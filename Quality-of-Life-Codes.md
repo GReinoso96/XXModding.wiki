@@ -1,4 +1,7 @@
 # First Generation
+### How to Use
+If you're using other cheats, edit the gamecode.pnach (replace "gamecode" with the last code in the gametitle lines below) file inside the cheats folder of PCSX2, otherwise create a new one.
+
 ## Monster Hunter (PS2)
 ```
 gametitle=Monster Hunter [SLPM_654.95] (J) [C2008A92]
