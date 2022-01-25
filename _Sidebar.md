@@ -1,4 +1,8 @@
 [[Home]]<br/>
+
+### All Games
+[[Weapon Debloat Codes]]<br/>
+
 ### MHXX and MHGU
 [[Weapons]]<br/>
 [[Armors]]<br/>
