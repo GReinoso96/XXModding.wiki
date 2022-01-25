@@ -1,7 +1,7 @@
 [[Home]]<br/>
 
 ### All Games
-[[Weapon Debloat Codes]]<br/>
+[[Quality of Life Codes]]<br/>
 
 ### MHXX and MHGU
 [[Weapons]]<br/>
