@@ -37,5 +37,19 @@ patch=1,EE,404326C0,extended,000B0001
 patch=1,EE,00000064,extended,00000000
 ```
 
+# Third Generation
+## Monster Hunter 3U (3DS) (Should work on EUR and USA).
+```
+[Raw Unbloat]
+C0000000 0000000D
+10BA2BF8 00000064
+DC000000 00000004
+D1000000 00000000
+
+[Base Def to 1]
+208f2fc0 00000001
+208ec7b8 00000001
+```
+
 # Credits
 * IncognitoMan for telling me what to look for.
