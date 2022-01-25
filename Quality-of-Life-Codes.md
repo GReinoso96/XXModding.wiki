@@ -39,6 +39,7 @@ patch=1,EE,00000064,extended,00000000
 
 # Third Generation
 ## Monster Hunter 3U (3DS) (Should work on EUR and USA).
+Code by Chantox.
 ```
 [Raw Unbloat]
 C0000000 0000000D
@@ -50,6 +51,12 @@ D1000000 00000000
 208f2fc0 00000001
 208ec7b8 00000001
 ```
+## Monster Hunter 3U (Wii U)
+No code yet.
+```
+Bloat values can be found at 0x1017C13C.
+```
 
 # Credits
 * IncognitoMan for telling me what to look for.
+* Chantox for the 3U 3ds code.
