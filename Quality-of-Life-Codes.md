@@ -33,3 +33,6 @@ gametitle=Monster Hunter 2 [SLPM_662.80] (J) [2F0E94A1]
 patch=1,EE,404326C0,extended,000B0001
 patch=1,EE,00000064,extended,00000000
 ```
+
+# Credits
+* IncognitoMan for telling me what to look for.
