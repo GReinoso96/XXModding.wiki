@@ -9,6 +9,42 @@ gametitle=Monster Hunter [SLPM_654.95] (J) [C2008A92]
 patch=1,EE,40354750,extended,00060001
 patch=1,EE,3f800000,extended,00000000
 
+//Rare-2 Custom Color (Blue, Green, Red, Alpha) Yellow: 00BDBB40
+patch=1,EE,20354644,extended,00BDBB40
+patch=1,EE,00354639,extended,00000009
+
+//Rare-3 Custom Color (Blue, Green, Red, Alpha) Purple: 00331E20
+patch=1,EE,20354648,extended,00331E20
+patch=1,EE,0035463A,extended,0000000A
+
+//Map scale 0.35
+patch=1,EE,1012E358,extended,00003EB3
+patch=1,EE,1012E360,extended,00003333
+//Map X Pos further right
+patch=1,EE,0012E33C,extended,000000F8
+
+//Replace "Finding Raw Meat" (Village 1 Star)
+patch=1,EE,D064D20D,extended,00000083
+patch=1,EE,1064D20D,extended,000000XX
+
+//Replace "Cooking Meat" (Village 1 Star)
+patch=1,EE,D064D23D,extended,00000084
+patch=1,EE,1064D23D,extended,000000XX
+
+//Replace "Gathering Items" (Village 1 Star)
+patch=1,EE,D064D26D,extended,00000085
+patch=1,EE,1064D26D,extended,000000XX
+
+//Replace "Combining Potions" (Village 1 Star)
+patch=1,EE,D064D29D,extended,00000086
+patch=1,EE,1064D29D,extended,000000XX
+
+//Replace "Fishing" (Village 1 Star)
+patch=1,EE,D064D2CD,extended,00000087
+patch=1,EE,1064D2CD,extended,000000XX
+
+//Change XX with the ID of the quest you want
+
 gametitle=Monster Hunter [SLUS_208.96] (USA) [0EF16A99]
 //Raw Debloater
 patch=1,EE,4035DED0,extended,00070001
