@@ -113,12 +113,13 @@ D1000000 00000000
 208ec7b8 00000001
 ```
 ## Monster Hunter 3U (Wii U)
-No code yet.
+By chantox.
+Visit [this page.](https://github.com/chantox1/MH3U-WiiU-Patcher), cemu doesn't currently support cheats.
 ```
 Bloat values can be found at 0x1017C13C.
 ```
 # Fourth Generation
-## Monster Hunter 4U EUR 1.1
+## Monster Hunter 4U USA and EUR 1.1
 By Chantox.
 ```
 [Raw Unbloat]
