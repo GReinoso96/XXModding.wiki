@@ -64,6 +64,18 @@ patch=1,EE,402B01D0,extended,00070001
 patch=1,EE,00000064,extended,00000000
 ```
 
+## Monster Hunter G (Wii) Gecko Codes
+```
+[Raw Debloater]
+0465EC80 00000064
+0465EC84 00000064
+0465EC88 00000064
+0465EC8C 00000064
+0465EC90 00000064
+0465EC94 00000064
+0465EC98 00000064
+```
+
 # Second Generation
 ## Monster Hunter 2 (PS2)
 ```
