@@ -72,8 +72,21 @@ gametitle=Monster Hunter 2 [SLPM_662.80] (J) [2F0E94A1]
 patch=1,EE,404326C0,extended,000B0001
 patch=1,EE,00000064,extended,00000000
 ```
-
 # Third Generation
+## Monster Hunter Tri (USA) Gecko Codes
+```
+[Raw Debloater]
+045DCC50 00000064
+045DCC54 00000064
+045DCC58 00000064
+045DCC5C 00000064
+045DCC60 00000064
+045DCC64 00000064
+045DCC68 00000064
+045DCC6C 00000064
+045DCC70 00000064
+```
+
 ## Monster Hunter 3U (3DS) (Should work on EUR and USA).
 Code by Chantox.
 ```
@@ -92,7 +105,17 @@ No code yet.
 ```
 Bloat values can be found at 0x1017C13C.
 ```
+# Fourth Generation
+## Monster Hunter 4U EUR 1.1
+By Chantox.
+```
+[Raw Unbloat]
+C0000000 0000000F
+10ED24A0 00000064
+DC000000 00000004
+D1000000 00000000
+```
 
 # Credits
 * IncognitoMan for telling me what to look for.
-* Chantox for the 3U 3ds code.
+* Chantox for the 3U 3ds and 4U codes.
