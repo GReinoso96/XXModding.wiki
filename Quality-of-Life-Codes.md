@@ -84,6 +84,25 @@ gametitle=Monster Hunter 2 [SLPM_662.80] (J) [2F0E94A1]
 patch=1,EE,404326C0,extended,000B0001
 patch=1,EE,00000064,extended,00000000
 ```
+## Monster Hunter Freedom 2 (USA)
+```
+//Raw Debloater
+_C0 True Raw/Ele/Status
+_L 0x0015A00F 0x00000000
+_L 0x0015A026 0x00000000
+_L 0x40112D04 0x000B0001  
+_L 0x00000064 0x00000000
+```
+## Monster Hunter Freedom Unite (USA)
+```
+//Raw Debloater
+_C0 True Raw/Ele/Status
+_L 0x001CF142 0x00000020
+_L 0x001CF159 0x00000020
+_L 0x4013ACDC 0x000B0001  
+_L 0x00000064 0x00000000
+```
+
 # Third Generation
 ## Monster Hunter Tri (USA) Gecko Codes
 ```
