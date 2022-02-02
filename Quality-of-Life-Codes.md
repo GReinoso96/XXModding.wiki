@@ -84,7 +84,7 @@ gametitle=Monster Hunter 2 [SLPM_662.80] (J) [2F0E94A1]
 patch=1,EE,404326C0,extended,000B0001
 patch=1,EE,00000064,extended,00000000
 ```
-## Monster Hunter Freedom 2 (USA)
+## Monster Hunter Freedom 2 (EUR)
 ```
 //Raw Debloater
 _C0 True Raw/Ele/Status
