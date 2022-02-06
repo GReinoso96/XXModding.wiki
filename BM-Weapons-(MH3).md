@@ -23,7 +23,7 @@ struct WeaponData_MH3 {
 
 # Offsets
 
-| Weapon Class | Offset (File) (USA) | Offset (Memory) (USA) |
+| Weapon Class | com_data.rso (USA) | Memory (USA) |
 | --- | --- | --- |
 | Great Sword | 0x2EA60 | 0x80897860 |
 | Sword and Shield | 0x2F330 | 0x80898130 |
