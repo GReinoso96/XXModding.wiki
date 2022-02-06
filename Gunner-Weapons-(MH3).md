@@ -30,7 +30,7 @@ struct GunPartData_MH3 {
 
 # Offsets
 
-| Part | File (USA) | Memory (USA) |
+| Part | com_data.rso (USA) | Memory (USA) |
 | --- | --- | --- |
 | Frame | 0x2E1A8 | 0x80896FA8 |
 | Stock | 0x2E478 | 0x80897278 |
