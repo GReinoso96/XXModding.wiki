@@ -82,6 +82,7 @@
 [[Gunner Weapons (MHG)]]<br/>
 [[Items (MHG)]]<br/>
 [[Quest Format (MHG)]]<br/>
+[[UI Code (MHG)]]<br/>
 
 ### MHF1
 
