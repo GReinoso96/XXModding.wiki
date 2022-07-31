@@ -73,6 +73,7 @@
 [[Armors (MH1)]]<br/>
 [[BM Weapons (MH1)]]<br/>
 [[Gunner Weapons (MH1)]]<br/>
+[[Animation Sets (MH1)]]<br/>
 
 ### MHG
 
