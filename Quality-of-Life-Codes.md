@@ -50,10 +50,35 @@ gametitle=Monster Hunter [SLUS_208.96] (USA) [0EF16A99]
 patch=1,EE,4035DED0,extended,00070001
 patch=1,EE,00000064,extended,00000000
 
-gametitle=Monster Hunter [SLES_527.07] (EUR) [6E8BAF03]
-//Raw Debloater
-patch=1,EE,403201A0,extended,00070001
-patch=1,EE,00000064,extended,00000000
+//Roll to X
+patch=1,EE,E0160020,extended,0056FAD0
+patch=1,EE,1056FAD0,extended,00000040
+patch=1,EE,1056f77c,extended,00000220
+patch=1,EE,1056e3f4,extended,00000040
+patch=1,EE,1056E39C,extended,00000040
+patch=1,EE,1056DED4,extended,00000040
+patch=1,EE,1056e0fc,extended,00000040
+patch=1,EE,1056e18c,extended,00000040
+patch=1,EE,1056e064,extended,00000040
+patch=1,EE,1056dfac,extended,00000040
+patch=1,EE,1056DD1C,extended,00000040
+patch=1,EE,1056ddfc,extended,00000040
+patch=1,EE,1056d394,extended,00000040
+patch=1,EE,10574810,extended,00000040
+//Wall Climb to O
+patch=1,EE,1056FB98,extended,00000020
+//Gather to O
+patch=1,EE,1056FD14,extended,00000020
+patch=1,EE,0056d464,extended,00000020
+//Trade to O?
+patch=1,EE,1056F5E8,extended,00000020
+//Running
+patch=1,EE,10572A34,extended,00000040
+//Combos
+patch=1,EE,1056d76c,extended,00000040
+patch=1,EE,1056d95c,extended,00000040
+patch=1,EE,1056da64,extended,00000040
+patch=1,EE,1056d834,extended,00000040
 ```
 
 ## Monster Hunter G (PS2)
