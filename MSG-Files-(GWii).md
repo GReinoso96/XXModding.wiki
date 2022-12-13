@@ -1,5 +1,5 @@
 ```
-.msg
+msg .dat
 struct msgFormat {
 	int32 unknown;
 	int32 entryCount;
