@@ -84,6 +84,7 @@
 [[Items (MHG)]]<br/>
 [[Quest Format (MHG)]]<br/>
 [[UI Code (MHG)]]<br/>
+[[MSG Files (GWii)]]<br/>
 
 ### MHF1
 
