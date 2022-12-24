@@ -9,8 +9,11 @@
 [[Item Editing]]<br/>
 [[Item Combinations]]<br/>
 
-### GU and XX Tutorials
+### Tutorials
+#### MHXX and MHGU
 [[Porting Equipment|Monster-Hunter-Generations-Ultimate-Weapon-Transmog-and-MHXX-exclusive-content-porting-tutorial]]
+#### PS2
+[[Porting Frontier Weapons|Porting Weapons (PS2)]]
 
 <details>
 <summary>3rd Gen</summary>
