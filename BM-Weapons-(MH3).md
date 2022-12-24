@@ -1,7 +1,6 @@
 ```
 struct WeaponData_MH3 {
-	byte unk1;
-	byte model;
+	int16 model;
 	byte rarity;
 	byte unk2;
 	int32 price;
@@ -15,7 +14,8 @@ struct WeaponData_MH3 {
 	byte ailmentDamage;
 	byte slots;
 	byte variable;
-	byte unk3[2];
+	byte availability;
+	byte sortOrder;
 	byte boostType;
 	byte unk4;
 }
@@ -59,3 +59,13 @@ struct WeaponData_MH3 {
 | 1 | Poison |
 | 2 | Paralysis |
 | 3 | Sleep |
+
+## Availability
+
+| Value | Description |
+| 0 | Disable from crafting or upgrading into |
+| 1 | Always Available? |
+| 2 | Available as long as you have the first item? |
+| 3 | Boosted Long Sword and Switch Axes |
+| 4 | Switch Axes |
+| 5 | Boosted Switch Axes, Ananta Boneblade |
