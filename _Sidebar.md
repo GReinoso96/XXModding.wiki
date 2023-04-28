@@ -2,6 +2,7 @@
 
 ### All Games
 [[Quality of Life Codes]]<br/>
+[[Button Values]]<br/>
 
 ### MHXX and MHGU
 [[Weapons]]<br/>
