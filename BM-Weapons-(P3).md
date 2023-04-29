@@ -42,6 +42,10 @@ struct WeaponData_MHP3 {
 * SortOrder: Lower numbers come first when sorting, unchecked.
 * unk2: Unknown, always zero.
 
+| Weapon | Address |
+| - | - |
+| Switch Axe | 0x0898D60C |
+
 | Value | GL | HH | SA |
 | --- | --- | --- | --- |
 | 00 | Normal Lvl 1 | WRB | Power |
