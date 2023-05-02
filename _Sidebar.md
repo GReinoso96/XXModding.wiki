@@ -37,6 +37,7 @@
 
 ### MHP3rd
 
+[[Attack Calculation (P3)]]<br/>
 [[File List (P3)]]<br/>
 [[EBoot.bin (P3)]]<br/>
 [[Items (P3)]]<br/>
