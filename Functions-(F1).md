@@ -59,7 +59,7 @@ graphicID = ID of the graphic to be used.
 | 0x32 | Button Circle |
 | 0x33 | Button Cross |
 | 0x34 | Button Triangle |
-| 0x35 | Button Circle |
+| 0x35 | Button Square |
 | 0x36 | Button L |
 | 0x37 | Button R |
 | 0x38 | Analog Stick |
