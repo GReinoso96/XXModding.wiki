@@ -93,6 +93,7 @@
 
 ### MHF1
 
+[[Functions (F1)]]<br/>
 [[EBoot.bin (F1)]]<br/>
 [[Items (F1)]]<br/>
 [[Quest Format (F1)]]<br/>
