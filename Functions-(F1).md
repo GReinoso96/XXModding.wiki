@@ -158,3 +158,13 @@ graphicID = ID of the graphic to be used.
 | 0x16B | Guild Card Gold |
 | 0x16C | Equipped Mark Small |
 | 0x16D | Star Mark |
+
+Graphic UV definitions start at 0x088f1974.
+
+| Byte | Description |
+| - | - |
+| uint16 | Top Left X |
+| uint16 | Top Left Y |
+| uint16 | Length X |
+| uint16 | Length Y |
+| uint32 | Unknown |
