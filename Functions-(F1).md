@@ -1,3 +1,12 @@
+## SetUp_Shop_Menu(unk param_1)
+Found at 0x0883acf4.
+Used to draw the different shop windows, used for item shops, armory and blacksmith.
+
+'''
+
+'''
+
+
 ## Draw_General_Graphic(int pointer, uint posX, uint posY, uint width, uint height, int graphicID)
 Found in [overlayname] 0x088318e4.
 
