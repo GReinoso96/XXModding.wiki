@@ -101,7 +101,7 @@ graphicID = ID of the graphic to be used.
 | 0x9C | White Arrow Down |
 | 0x9D | White Arrow Up |
 | 0xAE | Quest Menu Background (Level Selection) |
-| 0xAF | Quest Menu Background (School Rules?) |
+| 0xAF | Monster Icon Background |
 | 0xB0 | Quest Menu Background (Quest Info) |
 | 0xB1 | Quest Type Indicator (Hunting) |
 | 0xB2 | Quest Type Indicator (Elder Dragon) |
