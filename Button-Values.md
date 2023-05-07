@@ -45,3 +45,12 @@
 | 0x0020 | Circle |
 | 0x0040 | Cross |
 | 0x0080 | Square |
+
+
+### Game Addresses
+| Buffer | MH2 |
+| - | - |
+| Press Buffer 1 | 0x005F8D40 |
+| Old Press Buffer 1 | 0x005F8D42 |
+| Hold Buffer 1 | 0x005F8D44 |
+| Old Hold Buffer 1 | 0x005F8D46 |
