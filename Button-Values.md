@@ -7,16 +7,16 @@
 | 0x20 | Dpad Right |
 | 0x40 | Dpad Down |
 | 0x80 | Dpad Left 
-| 0x0001 | L |
-| 0x0002 | R |
-| 0x0010 | Triangle |
-| 0x0020 | Circle |
-| 0x0040 | Cross |
-| 0x0080 | Square |
-| 0x000010 | Analog Up |
-| 0x000020 | Analog Right |
-| 0x000040 | Analog Down |
-| 0x000080 | Analog Left |
+| 0x0100 | L |
+| 0x0200 | R |
+| 0x1000 | Triangle |
+| 0x2000 | Circle |
+| 0x4000 | Cross |
+| 0x8000 | Square |
+| 0x100000 | Analog Up |
+| 0x200000 | Analog Right |
+| 0x400000 | Analog Down |
+| 0x800000 | Analog Left |
 
 ### Game Addresses
 | Buffer | MHF1 EUR |
