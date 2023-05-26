@@ -102,9 +102,48 @@ patch=1,EE,00000064,extended,00000000
 ```
 ## Monster Hunter Freedom (EUR) ULES00318
 ```
-_C0 True Raw
+_C1 True Raw
 _L 0x400F2B10 0x000B0001
 _L 0x00000064 0x00000000
+
+_C1 MAC Address Workaround
+_L 0x01058D30 0x000000XX
+_L 0x01058D31 0x000000XX
+_L 0x01058D32 0x000000XX
+_L 0x01058D33 0x000000XX
+_L 0x01058D34 0x000000XX
+_L 0x01058D35 0x000000XX
+
+Change each XX with the characters from your PPSSPP MAC address.
+Enable in village, save and then disable, the new MAC address will be saved for the character you're using.
+```
+
+## Monster Hunter Freedom (USA) ULUS10084
+```
+_C1 MAC Address Fix [USA]
+_L 0x01057FB0 0x000000XX
+_L 0x01057FB1 0x000000XX
+_L 0x01057FB2 0x000000XX
+_L 0x01057FB3 0x000000XX
+_L 0x01057FB4 0x000000XX
+_L 0x01057FB5 0x000000XX
+
+Change each XX with the characters from your PPSSPP MAC address.
+Enable in village, save and then disable, the new MAC address will be saved for the character you're using.
+```
+
+## Monster Hunter Freedom (JPN) ULJM05066
+```
+_C1 MAC Address Fix [JPN]
+_L 0x01057730 0x000000XX
+_L 0x01057731 0x000000XX
+_L 0x01057732 0x000000XX
+_L 0x01057733 0x000000XX
+_L 0x01057734 0x000000XX
+_L 0x01057735 0x000000XX
+
+Change each XX with the characters from your PPSSPP MAC address.
+Enable in village, save and then disable, the new MAC address will be saved for the character you're using.
 ```
 
 # Second Generation
