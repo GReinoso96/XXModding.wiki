@@ -63,6 +63,7 @@ struct WeaponData_MH3 {
 ## Availability
 
 | Value | Description |
+| - | - |
 | 0 | Disable from crafting or upgrading into |
 | 1 | Always Available? |
 | 2 | Available as long as you have the first item? |
