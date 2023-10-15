@@ -87,6 +87,12 @@ gametitle=Monster Hunter G [SLPM_658.69] (J) [29396A53]
 //Raw Debloater
 patch=1,EE,402B01D0,extended,00070001
 patch=1,EE,00000064,extended,00000000
+
+//HRP Reduction Disable
+patch=1,EE,20526130,extended,3F800000
+patch=1,EE,20526134,extended,3F800000
+patch=1,EE,20526138,extended,3F800000
+patch=1,EE,2052613C,extended,3F800000
 ```
 
 ## Monster Hunter G (Wii) Gecko Codes
