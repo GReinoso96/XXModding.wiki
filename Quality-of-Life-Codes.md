@@ -109,7 +109,8 @@ patch=1,EE,2052613C,extended,3F800000
 ## Monster Hunter Freedom (EUR) ULES00318
 ```
 _C1 Input Drop Fix
-_L 0x210DCFB4 0x1060000C
+_L 0xD10DCFB6 0x00001460
+_L 0x110DCFB6 0x00001060
 
 _C1 Hold to Gather (Crouched)
 _L 0xD10FB068 0x000004A4
@@ -134,7 +135,8 @@ Enable in village, save and then disable, the new MAC address will be saved for 
 ## Monster Hunter Freedom (USA) ULUS10084
 ```
 _C1 Input Drop Fix [USA]
-_L 0x210DC1BC 0x1060000C
+_L 0xD10DC1BE 0x00001460
+_L 0x110DC1BE 0x00001060
 
 _C1 Hold to Gather (Crouched)
 _L 0xD10FA270 0x000004A4
@@ -155,7 +157,8 @@ Enable in village, save and then disable, the new MAC address will be saved for 
 ## Monster Hunter Freedom (JPN) ULJM05066
 ```
 _C1 Input Drop Fix [JPN]
-_L 0x210DB8CC 0x1060000C
+_L 0xD10DB8CE 0x00001460
+_L 0x110DB8CE 0x00001060
 
 _C1 Hold to Gather (Crouched)
 _L 0xD10F9988 0x000004A4
