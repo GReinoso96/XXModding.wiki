@@ -33,6 +33,7 @@
 [[Items (MH3)]]<br/>
 [[Armors (MH3)]]<br/>
 [[BM Weapons (MH3)]]<br/>
+[[Sharpness Data (MH3)]]<br/>
 [[Gunner Weapons (MH3)]]<br/>
 
 ### MHP3rd
