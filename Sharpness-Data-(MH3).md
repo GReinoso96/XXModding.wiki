@@ -5,9 +5,9 @@ ptr kireaji_gs     (0x805BFD78)
 ptr kireaji_sns    (0x805BFDE8)
 ptr kireaji_hammer (0x805BFE58)
 ptr kireaji_lance  (0x805BFEC8)
+ptr kireaji_gs     (0x805BFD78) //Frame
 ptr kireaji_gs     (0x805BFD78) //Barrel
 ptr kireaji_gs     (0x805BFD78) //Stock
-ptr kireaji_gs     (0x805BFD78) //Frame
 ptr kireaji_gs     (0x805BFD78) //Long Sword
 ptr kireaji_sa     (0x805BFF38)
 ```
