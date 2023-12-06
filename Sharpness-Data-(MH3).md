@@ -22,4 +22,8 @@ int16 White;
 int16 Purple;
 ```
 
+## Explanation
 Each int16 is a cummulative number from 0 to 450, for example, 50 points of Red and 10 of Orange would be 50, 60.
+
+## Sharpness Level
+Sharpness level on a weapon goes from 0 to 6, 0 is minimal sharpness (150 points) and 6 is a full bar (450 points), 6 is only attainable with Sharpness +1.
