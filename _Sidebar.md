@@ -17,6 +17,15 @@
 [[Porting Frontier Weapons|Porting Weapons (PS2)]]
 
 <details>
+<summary>5th Gen</summary>
+
+## MHRS
+
+[[Weapon Base Data (RS)]]<br/>
+
+</details>
+<details>
+
 <summary>3rd Gen</summary>
 
 ### MH3U
