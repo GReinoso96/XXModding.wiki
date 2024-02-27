@@ -1,16 +1,22 @@
 ```
+Memory: 0x0899A23A
+  File: 0x001987EE
+
 struct ItemData_MHFU {
-	byte maxStack;
-	byte unk1;
-	byte icon;
-	byte color;
-	byte unk2[5];
-	int32 priceBuy;
-	int32 priceSell;
-	byte unk3[7];
+	byte rarity
+	byte stackAmt
+	byte unk
+	byte icon
+	byte color
+	byte unk[5]
+	int32 priceBuy
+	int32 priceSell
+	byte unk[6]
 }
 ```
 
+
+* Rarity: 0 = Rare-1
 * Max Stack: How many of this item can you hold in your pouch.
 * Unk1: Certain values show the food fangs over the icon.
 * Icon: Icon ID.
