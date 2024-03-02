@@ -105,6 +105,18 @@ patch=1,EE,2052613C,extended,3F800000
 0465EC90 00000064
 0465EC94 00000064
 0465EC98 00000064
+
+```
+## Monster Hunter 2 (JPN) SLPM-66280
+```
+[Cheats\No Crafting Cutscene]
+author=YuzucchiNyan
+description=Disables the unskippable cutscene that plays when you craft a piece of equipment.
+patch=1,EE,D06c5046,extended,00001083
+patch=1,EE,206c5044,extended,14800066
+patch=1,EE,D06c502A,extended,000024C2
+patch=1,EE,006c5028,extended,24C20002
+
 ```
 ## Monster Hunter Freedom (EUR) ULES00318
 ```
