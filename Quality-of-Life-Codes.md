@@ -105,19 +105,8 @@ patch=1,EE,2052613C,extended,3F800000
 0465EC90 00000064
 0465EC94 00000064
 0465EC98 00000064
+```
 
-```
-## Monster Hunter 2 (JPN) SLPM-66280
-```
-[Cheats\No Crafting Cutscene]
-author=YuzucchiNyan
-description=Disables the unskippable cutscene that plays when you craft a piece of equipment.
-patch=1,EE,D06c5046,extended,00001083
-patch=1,EE,206c5044,extended,14800066
-patch=1,EE,D06c502A,extended,000024C2
-patch=1,EE,006c5028,extended,24C20002
-
-```
 ## Monster Hunter Freedom (EUR) ULES00318
 ```
 _C1 Input Drop Fix
@@ -189,12 +178,22 @@ Enable in village, save and then disable, the new MAC address will be saved for 
 ```
 
 # Second Generation
-## Monster Hunter 2 (PS2)
+## Monster Hunter 2 (JPN) SLPM_662.80
 ```
-gametitle=Monster Hunter 2 [SLPM_662.80] (J) [2F0E94A1]
-//Raw Debloater
+[Cheats\Raw Debloat]
+author=YuzucchiNyan
+description=Disables the unskippable cutscene that plays when you craft a piece of equipment.
 patch=1,EE,404326C0,extended,000B0001
 patch=1,EE,00000064,extended,00000000
+
+[Cheats\No Crafting Cutscene]
+author=YuzucchiNyan
+description=Disables the unskippable cutscene that plays when you craft a piece of equipment.
+patch=1,EE,D06c5046,extended,00001083
+patch=1,EE,206c5044,extended,14800066
+patch=1,EE,D06c502A,extended,000024C2
+patch=1,EE,006c5028,extended,24C20002
+
 ```
 ## Monster Hunter Freedom 2 (EUR) ULES00851
 ```
