@@ -182,7 +182,7 @@ Enable in village, save and then disable, the new MAC address will be saved for 
 ```
 [Cheats\Raw Debloat]
 author=YuzucchiNyan
-description=Disables the unskippable cutscene that plays when you craft a piece of equipment.
+description=Makes weapons show their true Raw.
 patch=1,EE,404326C0,extended,000B0001
 patch=1,EE,00000064,extended,00000000
 
