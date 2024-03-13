@@ -46,7 +46,24 @@ patch=1,EE,1064D2CD,extended,000000XX
 //Change XX with the ID of the quest you want
 
 gametitle=Monster Hunter [SLUS_208.96] (USA) [0EF16A99]
-//Raw Debloater
+[QoL\Sort default to Yes]
+Author=Yuzucchi
+Description=Defaults sorting prompts to Yes
+patch=1,EE,D05cc28A,extended,0000A043
+patch=1,EE,205cc288,extended,A0400021
+patch=1,EE,D05cbf0A,extended,0000A043
+patch=1,EE,205cbf08,extended,A0400021
+patch=1,EE,D05ccc6A,extended,0000A067
+patch=1,EE,205ccc68,extended,A0600021
+patch=1,EE,D05cd4b2,extended,0000A067
+patch=1,EE,205cd4b0,extended,A0600021
+patch=1,EE,D05cda7A,extended,0000A067
+patch=1,EE,205cda78,extended,A0600021
+patch=1,EE,D01199c6,extended,0000A047
+patch=1,EE,201199c4,extended,A040000F
+[QoL\Raw Debloater]
+Author=Yuzucchi
+Description=Makes weapons show their true Raw
 patch=1,EE,4035DED0,extended,00070001
 patch=1,EE,00000064,extended,00000000
 
