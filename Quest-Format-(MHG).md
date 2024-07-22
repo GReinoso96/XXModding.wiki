@@ -13,7 +13,7 @@
 | 0x28 | Unknown |
 | 0x2C | Unknown |
 | 0x30 | Address to strings for quest progress |
-| 0x34 | Unknown |
+| 0x34 | Address to strings|
 | 0x38 | HRP |
 | 0x3C | Unknown, HRP deduction? |
 | 0x40 | Unknown, always 0x64? |
