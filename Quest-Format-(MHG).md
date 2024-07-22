@@ -16,7 +16,9 @@
 | 0x34 | Unknown |
 | 0x38 | HRP |
 | 0x3C | Unknown, HRP deduction? |
-| 0x40 | Unknown, always 0x64? |
+| 0x40 | Boss Size |
+| 0x42 | Monster Difficulty (0 = Village, 2 = GR) |
+| 0x43 | Spawn Rules? (2 = Random?) |
 | 0x44 | Unknown |
 | 0x48 | Quest Type |
 | 0x49 | Boss size base value? |
