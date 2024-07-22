@@ -7,7 +7,7 @@
 | 0x10 | Address of Objective definitions |
 | 0x14 | Small Monsters Address |
 | 0x18 | Large Monsters Address |
-| 0x1C | Unknown |
+| 0x1C | Zone Transition Nodes Address |
 | 0x20 | Unknown |
 | 0x24 | Unknown |
 | 0x28 | Unknown |
@@ -87,7 +87,7 @@ Likely used for asset loading, monster wont show up unless it's in this list.
 | 0x04 | Monster 2 ID |
 | ... | Until FFFF |
 
-### Offset to Boss Data
+### Offset to Monster Data
 Contains the actual monster definition and information.
 
 | Size | Description |
@@ -220,3 +220,24 @@ Contains the actual monster definition and information.
 | 57 | Defense 130 or less required |
 | 58 | Defense 180 or less required |
 | 59 | HR 27 to HR30 only |
+
+## Zone Transition Nodes
+
+| Size | Description |
+| --- | --- |
+| 0x4 | Pointer to Transition Node Data |
+| - | One per zone? FnH has 13 |
+
+### Node Data
+| Size | Description |
+| --- | --- |
+| 0x4 | ID of the target stage to connect to |
+| 0x4 | Float X |
+| 0x4 | Float -Y |
+| 0x4 | Float Z |
+| 0x4 | Float Radius |
+| 0x4 | Float Height? (Probably a cylinder) |
+| 0x4 | Float X (Target) |
+| 0x4 | Float -Y (Target) |
+| 0x4 | Float Z (Target) |
+| 0x4 | Byte Angle |
