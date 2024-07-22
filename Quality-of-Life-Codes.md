@@ -148,6 +148,12 @@ _L 0x01058D35 0x000000XX
 
 Change each XX with the characters from your PPSSPP MAC address.
 Enable in village, save and then disable, the new MAC address will be saved for the character you're using.
+
+_C1 SnS Debuff [EUR]
+_L 0xD077ACB1 0x20000096
+_L 0x0077ACB1 0x00000078
+
+Changes the boost to sharpness and damage from 1.5 to 1.2 like it is in Dos
 ```
 
 ## Monster Hunter Freedom (USA) ULUS10084
@@ -170,6 +176,12 @@ _L 0x01057FB5 0x000000XX
 
 Change each XX with the characters from your PPSSPP MAC address.
 Enable in village, save and then disable, the new MAC address will be saved for the character you're using.
+
+_C1 SnS Debuff [USA]
+_L 0xD0779F31 0x20000096
+_L 0x00779F31 0x00000078
+
+Changes the boost to sharpness and damage from 1.5 to 1.2 like it is in Dos
 ```
 
 ## Monster Hunter Freedom (JPN) ULJM05066
@@ -192,6 +204,12 @@ _L 0x01057735 0x000000XX
 
 Change each XX with the characters from your PPSSPP MAC address.
 Enable in village, save and then disable, the new MAC address will be saved for the character you're using.
+
+_C1 SnS Debuff [JPN]
+_L 0xD07796B1 0x20000096
+_L 0x007796B1 0x00000078
+
+Changes the boost to sharpness and damage from 1.5 to 1.2 like it is in Dos
 ```
 
 # Second Generation
