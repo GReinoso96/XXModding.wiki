@@ -1,7 +1,7 @@
 | Byte | Description |
 | --- | --- |
 | 0x00 | Always seems to point to 0x48, likely safe to use as an identifier |
-| 0x04 | Unknown, points to values after quest strings |
+| 0x04 | Address of Player Start points |
 | 0x08 | Address of Supply definitions |
 | 0x0C | Address of Reward definitions |
 | 0x10 | Address of Objective definitions |
