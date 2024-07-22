@@ -8,7 +8,7 @@
 | 0x14 | Small Monsters Address |
 | 0x18 | Large Monsters Address |
 | 0x1C | Zone Transition Nodes Address |
-| 0x20 | Unknown |
+| 0x20 | Unknown, two 0x10 size entries per zone |
 | 0x24 | Unknown |
 | 0x28 | Unknown |
 | 0x2C | Unknown |
