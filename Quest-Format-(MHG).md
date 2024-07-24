@@ -11,7 +11,7 @@
 | 0x20 | Unknown, two 0x10 size entries per zone |
 | 0x24 | Unknown |
 | 0x28 | Address to Gathering nodes |
-| 0x2C | Unknown |
+| 0x2C | Interactables (Uniques) |
 | 0x30 | Address to strings for quest progress |
 | 0x34 | Unknown |
 | 0x38 | HRP |
@@ -259,7 +259,7 @@ Contains the actual monster definition and information.
 | 0x4 | Float X |
 | 0x4 | Float -Y |
 | 0x4 | Float Z |
-| 0x4 | Float Weight (Affects behavior of Gather Times Left) |
+| 0x4 | Float Radius |
 | 0x2 | Gatherable List ID |
 | 0x2 | Gather Times Left |
 | 0x2 | Type |
@@ -273,3 +273,20 @@ Contains the actual monster definition and information.
 | 0x0 | Normal |
 | 0x3 | Mining |
 | 0x4 | Bugnet (Spawns fireflies) |
+
+## Interactables
+| Size | Description |
+| --- | --- |
+| 0x4 | Pointer to interactable data |
+| - | One for every stage (90) |
+
+### Interactable Data
+| Size | Description |
+| --- | --- |
+| 0x2 | ID (Increments for different fishing nodes, 0 for everything else) |
+| 0x2 | Type |
+| 0x4 | Float X |
+| 0x4 | Float -Y |
+| 0x4 | Float Z |
+| 0x4 | Float Radius |
+| 0x4 | Byte Angle |
