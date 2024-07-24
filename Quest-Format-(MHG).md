@@ -10,7 +10,7 @@
 | 0x1C | Zone Transition Nodes Address |
 | 0x20 | Unknown, two 0x10 size entries per zone |
 | 0x24 | Unknown |
-| 0x28 | Unknown |
+| 0x28 | Address to Gathering nodes |
 | 0x2C | Unknown |
 | 0x30 | Address to strings for quest progress |
 | 0x34 | Unknown |
@@ -243,3 +243,25 @@ Contains the actual monster definition and information.
 | 0x4 | Float -Y (Target) |
 | 0x4 | Float Z (Target) |
 | 0x4 | Byte Angle |
+
+
+## Gathering Nodes
+
+| Size | Description |
+| --- | --- |
+| 0x4 | Pointer to Unknown Data |
+| 0x4 | Empty? |
+| 0x4 | Pointer to nodes for every area in the game |
+
+### Node Data
+| Size | Description |
+| --- | --- |
+| 0x4 | Float X |
+| 0x4 | Float -Y |
+| 0x4 | Float Z |
+| 0x4 | Float Radius |
+| 0x2 | Gatherable List ID |
+| 0x2 | Gather Times |
+| 0x2 | Type |
+| 0x2 | Unknown |
+| - | Repeat until Float X is -1 |
