@@ -259,9 +259,17 @@ Contains the actual monster definition and information.
 | 0x4 | Float X |
 | 0x4 | Float -Y |
 | 0x4 | Float Z |
-| 0x4 | Float Radius |
+| 0x4 | Float Weight (Affects behavior of Gather Times Left) |
 | 0x2 | Gatherable List ID |
-| 0x2 | Gather Times |
+| 0x2 | Gather Times Left |
 | 0x2 | Type |
 | 0x2 | Unknown |
 | - | Repeat until Float X is -1 |
+
+
+### Node Types
+| Byte | Description |
+| --- | --- |
+| 0x0 | Normal |
+| 0x3 | Mining |
+| 0x4 | Bugnet (Spawns fireflies) |
