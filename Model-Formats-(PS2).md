@@ -1,5 +1,7 @@
 The model format is a hierarchy/tree structure, the actual model file is contained in _amh.bin files, which are simple containers that pack the model and its skeleton.
 
+Models are Y-Up.
+
 ## Block Format
 ```
 u32 type
@@ -14,7 +16,7 @@ Container (0x1)
 ├Models (0x2)
 │└Objects (0x4) 8
 │ ├Faces (0x5)
-│ │└Face Defs (0x30000 or 0x40000)
+│ │└Face Strips (0x30000 or 0x40000)
 │ ├Material Remap (0x50000)
 │ ├Material Indexes (0x60000)
 │ ├Vertex Buffer (0x70000)
@@ -27,4 +29,18 @@ Container (0x1)
 │ └Material (0x1-0x5)
 └Textures (0xA)
   └Texture (0x0)
+```
+
+### Vertex Buffer
+```
+vec3[count] xyz
+```
+
+### Face Strips
+```
+for n in count:
+    u16 vert_cnt
+    u16 unk
+    for x in vert_cnt:
+        u32 vertex_id
 ```
