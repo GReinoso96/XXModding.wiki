@@ -30,7 +30,8 @@ for n in entry_count:
     u16 material_category_5;
     u16 material_category_6;
     u16 material_category_7;
-    u16
+    u16 material_category_8;
+```
 
 # Old Page - to be purged
 
