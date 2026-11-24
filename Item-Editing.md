@@ -1,3 +1,39 @@
+# Item Data (itemData.itm)
+
+```
+u32 header;
+u32 entry_count;
+
+for n in entry_count:
+    u32 id;
+    u8  type; // 1 = Bullet,  3 = Decoration, 4 = Coating, 5 = Kinsect Food
+    u8  rare; // 0 = Rare-1
+    u8  stack_size; // In pouch
+    u16  sort_id;
+    u8  account; // Turned into points
+    u8  supply; // Removed after quest
+    u8  edible; // Shows the edible mark over the icon
+    u8  usable; // Appears in the item wheel
+    u8  appraisable; // Appraised after rewards screen
+    u8  tradeable; // Confirmation needed
+    u8  infinite; // Normal S Lv1
+    u8  icon_id; // Position in icon sheet from left to right, top to bottom, base 0
+    u8  icon_color;
+    u8  unk6; // Rustshard and Ancient Shard set it to 2
+    u32 sell_price;
+    u32 buy_price;
+    u8  points; // How many points is this item worth when crafting equipment
+    u16 material_category_1; // Category ID
+    u16 material_category_2;
+    u16 material_category_3;
+    u16 material_category_4;
+    u16 material_category_5;
+    u16 material_category_6;
+    u16 material_category_7;
+    u16
+
+# Old Page - to be purged
+
 Items are defined in:
 
 `table/itemData.itm`
