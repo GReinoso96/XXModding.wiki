@@ -4,7 +4,7 @@
 u32 header;
 u32 entry_count;
 
-for n in entry_count:
+for n in entry_count {
     u32 id;
     u8  type; // 1 = Bullet,  3 = Decoration, 4 = Coating, 5 = Kinsect Food
     u8  rare; // 0 = Rare-1
@@ -31,6 +31,7 @@ for n in entry_count:
     u16 material_category_6;
     u16 material_category_7;
     u16 material_category_8;
+}
 ```
 
 # Old Page - to be purged
