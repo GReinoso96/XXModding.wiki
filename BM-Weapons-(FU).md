@@ -1,3 +1,119 @@
+# Weapon Base Data (weaponXXBaseData.wXXd)
+
+Length of each entry varies depending on the weapon:
+
+| Weapon ID | Name | Length |
+| - | - | - |
+| 00 | Great Sword | 33 |
+| 01 | Sword and Shield | 33 |
+| 02 | Hammer | 33 |
+| 03 | Lance | 33 |
+| 04 | Heavy Bowgun | 32 |
+| 05 | Unused | |
+| 06 | Light Bowgun | 32 |
+| 07 | Long Sword | 33 |
+| 08 | Switch Axe | 34 |
+| 09 | Gunlance | 34 |
+| 10 | Bow | 33 |
+| 11 | Dual Blades | 34 |
+| 12 | Hunting Horn | 33 |
+| 13 | Insect Glaive | 34 |
+| 14 | Charge Blade | 34 |
+
+You can programatically check the type by calculating `(Total Filesize - Header Size) / Entry Count`.
+
+```
+u32 header;
+u32 entry_count;
+
+for n in entry_count {
+    u32 id;
+    u16 model;
+    u16 sound;
+    u8  unk0;
+    u8  max_level;
+    u8  max_level_gr;
+    u8  rare; // 0 = Rare-1
+    u32 price; // Crafting and upgrading prices are calculated from this value
+    u8  unk1;
+    if length >= 33 {
+        u8  status_id; // None, Fire, Water, Thunder, Dragon, Ice, Poison, Paralysis, Sleep, Blast
+    }
+    if length == 34 {
+        u8 variable; // Depends on the weapon type
+    }
+    u8  color_id;
+    u16 unk2;
+    u16 flags; // Seregios, Chaos Gore weapon skills, Deviant Weapon
+    u8  upgrade_1_level; // At which level does this upgrade unlock
+    u8  upgrade_1_id; // Weapon ID to upgrade into
+    u8  upgrade_2_level;
+    u8  upgrade_2_id;
+    u8  upgrade_3_level;
+    u8  upgrade_3_id;
+    u8  upgrade_4_level;
+    u8  upgrade_4_id;
+    u8  upgrade_5_level;
+    u8  upgrade_5_id;
+}
+```
+
+# Weapon Level Data (weaponXXLevelData.wXXd)
+
+Only checked SnS for now, structure varies between weapons
+
+```
+u32 header;
+u32 entry_count;
+
+for n in entry_count {
+    u32 id;
+    u8  weapon_id; // Weapon ID this belongs to
+    u8  level;
+    u8  sharpness_id;
+    u8  sharpness_amount; // Actual sharpness: 150 + (25 * sharpness_amount)
+    u16 attack; // Raw
+    s8  defense;
+    s8  affinity;
+    s16 status_amount; // Elemental/Ailment damage
+    u8  slots;
+}
+```
+
+# Weapon Craft Data (weaponCreateWXX.wcd)
+
+```
+u32 header;
+u32 entry_count;
+
+for n in entry_count {
+    u16 level;
+    u16 base_weapon_id;
+    u16 unlock_flags;
+    u16 item_1_id;
+    u8  item_1_amount;
+    u8  item_1_required;
+    u16 item_2_id;
+    u8  item_2_amount;
+    u8  item_2_required;
+    u16 item_3_id;
+    u8  item_3_amount;
+    u8  item_3_required;
+    u16 item_4_id;
+    u8  item_4_amount;
+    u8  item_4_required;
+    u32 unk;
+    u16 scrap_1_id; // Scraps produced upon crafting
+    u16 scrap_1_amount;
+    u16 scrap_2_id;
+    u16 scrap_2_amount;
+    u16 scrap_3_id;
+    u16 scrap_3_amount;
+}
+```
+
+# Old Page - to be purged
+
 ```
 struct WeaponData {
     int16 model;
